@@ -1,3 +1,10 @@
+Team Gecko's has used the Interaction Design Lifecyle method as a guide throughout the project to complete the design of Class Buddy. 
+
+The first step of the Interaction Design Lifecycle completed was to identify needs/establish requirements of the application. This step involved a few different sections. Firstly, 
+
+
+The first stage of the design process for our product involved understanding what the stakeholders of our product most desired. Initially the team came up with a range of ideas which could be surveyed through the target demographic/stakeholders. 
+
 User Research: 
 
 Prototypes x3: 
