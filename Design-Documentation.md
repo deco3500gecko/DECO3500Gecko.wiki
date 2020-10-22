@@ -17,9 +17,14 @@ The 'nice to have' features for the MVP will be worked on if these 6 features ab
 
 Once these features for the MVP were established, the next action taken towards the first step of completing the Interaction Design Cycle was to acquire user research from the targeted demographic to ask their experience with primary school, education and test different possibilities of the needs and requirements used within the product. Google forms, a survey administration software used to collect information from users through surveys was used to achieve this user research. Due to these unseen circumstances of COVID-19, google forms was a great way for us to reach our targeted demographic online. As such, user research was completed with a sample size of 25 users. The demographic who participated was from both metropolitan and rural areas of Australia, with students aged 7-24 years old, primary school teachers and parents. The link to the survey can be seen below: https://docs.google.com/forms/d/11seosKCVfW6dhetUeq3h6G81aEvlRTMeeVOQuY9M8tc/prefill
 
-Some of the most important results from the survey can be seen below in image 1: 
+All the results from the survey can be viewed by this link https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB?usp=sharing. A summary of the most important results can be seen below:
+* 84% of participants believed 'it is important at any stage of primary and secondary school to attend daily if circumstances permit'.
+* 60% believed 'a game tracking a students attendance at school would motivate them to attend school more regularly and engage in class'.
+* 44% believed point system would be the best reward system, 33% coupons 
+* 40% thought teams of 4 would be most beneficial to students, 24% teams of 6, 12% half size of the class, 12% teams of 5 and 8% teams of 8. 
+* Most popular types of prizes/rewards after completion of game: 88% end of term party for whole class, 44% excursion for whole class, 40% subject fo choice for the day, 36% extra PE.
 
-The results collected from this user research allowed our team to move forward in the Interaction Design Lifecycle. 
+The results collected from this user research allowed our team to move forward in the Interaction Design Lifecycle to Design. It is here that we decided to design 3 different prototypes based on the top results received from user research. The end goal of these 3 designs was to test the different elements, designs and concepts with the targeted demographic through user testing. The following 3 designs can be viewed using this link: 
 
  
 
