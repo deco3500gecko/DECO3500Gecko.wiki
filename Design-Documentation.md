@@ -42,30 +42,5 @@ The main summary of results gathered can be seen below:
 To view all the results of this user testing please click this link 
 https://1drv.ms/x/s!Aog3k5tZJN2iiDUn4hEszcDycT4b?e=zT2Twa 
 
-From the user testing, results were analysed and evaluated to understand our nexts steps of the Interaction Design Lifecycle. It was decided that one more final design prototype would be needed before moving on to development. This would ultimately allow for all the design elements and evaluations of the 3 previous prototypes and user testing to be placed in one final refined design. Thus, the Interaction Design Lifecycle was completed for a second time. Evaluations from the previous cycle meant there were some more needs and requirements further established which lead to the redesign. Then an interactive version using XD was built. This was then sent to evaluation -> and then development for the final product. The final interaction design can be viewed using this link: 
-
-
-
-User Research: 
-
-Prototypes x3: 
-Space 
-
-Tug of War 
-
-Volleyball 
-
-User Testing:
-
-
-Final Prototype:
-
-
-Evaluation of Design Choices:
-
-
-Design Choices Justification: 
-
-
-
+From the user testing, results were analysed and evaluated to understand our nexts steps of the Interaction Design Lifecycle. It was decided that one more final design prototype would be needed before moving on to development. This would ultimately allow for all the design elements and evaluations of the 3 previous prototypes and user testing to be placed in one final refined design. Thus, the Interaction Design Lifecycle was completed for a second time. Evaluations from the previous cycle meant there were some more needs and requirements further established which lead to the redesign. Then an interactive version using XD was built. This was then sent to evaluation -> and then development for the final product. The final interaction design can be viewed using this link: https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen. 
 
