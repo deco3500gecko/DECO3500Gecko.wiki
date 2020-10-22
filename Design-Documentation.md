@@ -1,0 +1,41 @@
+STILL TO ADD IN
+1. Conference poster & Promotional Material: link to this up front so we see it first;
+2. Link to the prototype, and instructions for how to deploy and use it, including any login credentials;
+6. References not included in count. Reference in any style, but be consistent.
+
+Completed:
+3. Summary: what is the problem/opportunity space and how did you address it?
+The problem space/opportunity space discovered consists of school attendance at primary schools, particularly in non-metropolitan areas is lower than desired by the Queensland Education Department. This is attendance where circumstances are not related to unforeseen events. This problem is addressed using a website application where teamwork and a rewards-based system is implemented to overcome poor student attendance in Queensland primary schools of non-metropolitan areas.  
+
+4. Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+
+The design process used throughout this project was the Interaction Design Lifecycle where 4 stages are involved: 1. identify needs/establish requirements, 2. (Re) Design, 3. build interaction versions (prototypes), 4. evaluate. From here the cycle either continues for another round or X amount of rounds, or can go onto the final prototype. Our project utilised the cycle twice. The first cycle consisted of deciphering the ‘must have’ and ‘nice to have’ features of the MVP, user research, designing 3 different concepts, building 3 prototypes and evaluating these 3 different prototypes using user testing. The next cycle was used to further refine cycle 1 and it’s evaluation to create a final prototype which could be used for development. 
+
+The top-level narrative of our design for this project was carried out using a range of techniques to understand the core story elements of the MVP. These included defining the targeted demographic, setting (gamification concept), plot (storyline and experience for the user) and resolution (what outcomes are formed from this application). A range of quantitative and secondary research from previous studies and well known sites such as Queensland education was used to help define the issue and target demographic of this application. From this the targeted demographic (teachers and students) was established upon. Use cases for these users were then documented and can be viewed here ____Use cases___. The specific gamification concept and plot which would make up the experience gained throughout the application was confirmed using qualitative research such as surveys and A/B testing of different components, stories etc. Finally, the resolution of how the application overcomes resistance to solving our users problem was based on the Interaction Design Life Cycle used. For example this application in the short term creates extrinsic motivation but in the long term will motivate students intrinsically to attend school for their own education and engage in class for their own benefits to move forward and better their education in their life. 
+
+All the design work completed towards the application was carried out on a week to week basis from the beginning of September to mid October 2020. Essentially the team worked in fortnight sprints where the first sprint ran from 1st September - 15th September, second sprint: 16th September - 30th October and the last sprint was completed in one week from the 1st October to 8th October.
+
+Throughout the Interaction Design Life Cycle, qualitative research and usability testing was completed. In sprint 1, user research was conducted and enabled us to understand our demographics, experience with primary school, education in general and test different possibilities of the needs and requirements which could be used for the overall outcome of the application. The survey questions can be seen using this link: https://docs.google.com/forms/d/11seosKCVfW6dhetUeq3h6G81aEvlRTMeeVOQuY9M8tc/prefill 
+While the results from the survey can be viewed here: https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB?usp=sharing. 
+A second round of qualitative research was completed in sprint 2 where 3 different design versions had been created based on the evaluation of user research in sprint 1. The user testing in this sprint allowed for the team to test a larger sample of Queensland teachers who could potentially use the application moving forward. The main goal for this user testing was to further refine the setting and plot, design components and teacher management flow and design style of the application. The user testing questionnaire can be viewed using this link https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/prefill.
+While, the results and evaluation of these results here: https://1drv.ms/x/s!Aog3k5tZJN2iiDUn4hEszcDycT4b?e=zT2Twa
+
+Once all the quantitative and qualitative research was complete, a final prototype was designed and sent off for development. This prototype ultimately came about thanks to the Interaction Design Life Cycle and justifying evaluations and results provided throughout the way from users which participated in the research and testing. The prototype has been designed mainly for the teacher, the primary user. The overall style is contemporary, clean and straight to the point. The colour theme of white and light blue is appropriate and uplifting for both users. The setting and plot of ‘space’ was based on the majority results from user testing. A confirming reason why we stuck with space was also due to one teacher's comment that ‘space’ as a topic “links to the curriculum in Australia”.  The roll call page is very colourful yet still minimalistic and not confusing. The main goal was to create a home page which both teachers and students could visually and physically engage with on a day-to-day basis despite having different roles. The teachers management side of the web- application is easy to use, feasible for a teacher, professional and straightforward. Teachers from both the QLD teacher FB page and Primary School QLD teachers FB page made specific comments about the design and experience of the teachers management website side. Lastly, the reward system is used throughout the term which is justified based on the results collected from both user research and testing where a point system and teachers selecting the rewards is most fair for the class and concept overall. 
+
+The link to the final design interactive prototype on XD can be accessed here (THIS IS NOT THE FINAL PROTOTYPE FOR THE COURSE): https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen There is also no log in details, just press login. 
+
+5. Include a list of who did what in the project.
+   1. Secondary Research: Sophia, Sam and Branden 
+   2. Uses Cases: ___to be done___
+   3. Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and 
+      Tina
+   4. User research: Sophia, Sam, Branden 
+   5. Design versions x3: Sophia (volleyball x18 pages), Branden (space x7 
+      pages), Tina (tug of war x3 pages)
+   6. User testing: Sam and Sophia 
+   7. Final design prototype: Sophia 
+
+ 
+ 
+
+
