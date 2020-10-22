@@ -15,11 +15,15 @@ The 'nice to have' features for the MVP will be worked on if these 6 features ab
 4. 1 Teacher, Multiple Classes: A teacher can have multiple classes which they log in for and move around in the portal depending on the class selected. 
 5. Notify Parents of Students Attendance: notification, email set up to notify parents of the students of their attendance at school throughout the day, week, month, term and year. 
 
+Once these features for the MVP were established, the next action taken towards the first step of completing the Interaction Design Cycle was to acquire user research from the targeted demographic to ask their experience with primary school, education and test different possibilities of the needs and requirements used within the product. Google forms, a survey administration software used to collect information from users through surveys was used to achieve this user research. Due to these unseen circumstances of COVID-19, google forms was a great way for us to reach our targeted demographic online. As such, user research was completed with a sample size of 25 users. The demographic who participated was from both metropolitan and rural areas of Australia, with students aged 7-24 years old, primary school teachers and parents. The link to the survey can be seen below: https://docs.google.com/forms/d/11seosKCVfW6dhetUeq3h6G81aEvlRTMeeVOQuY9M8tc/prefill
+
+Some of the most important results from the survey can be seen below in image 1:
+
+The results collected from this user research allowed our team to move forward in the Interaction Design Lifecycle. 
 
  
 
 
-The first stage of the design process for our product involved understanding what the stakeholders of our product most desired. Initially the team came up with a range of ideas which could be surveyed through the target demographic/stakeholders. 
 
 User Research: 
 
