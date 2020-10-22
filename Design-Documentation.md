@@ -33,10 +33,16 @@ Again, due to COVID-19, the only way for our 3 different designs of the applicat
 The main goal of this user testing was to further refine the gamification concept, storyline, design components and teacher management flow/design style. The user testing questionnaire can be viewed using this link https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/prefill. 
 
 The main summary of results gathered can be seen below:
-*
+* 66.7% prefer space storyline/gamification concept 
+* 66.7% prefer volleyball teacher management designs
+* 50% preferred white and light blue as the main colours for the site
+* 58.3% liked a graphical bar chart to show team attendance 
+* 58.3% liked the volleyball log in page most 
 
-From the user testing, results were analysed and evaluated to understand our nexts steps of the Interaction Design Lifecycle. 
- 
+To view all the results of this user testing please click this link 
+___. 
+
+From the user testing, results were analysed and evaluated to understand our nexts steps of the Interaction Design Lifecycle. It was decided that one more final design prototype would be needed before moving on to development. This would ultimately allow for all the design elements and evaluations of the 3 previous prototypes and user testing to be placed in one final refined design. Thus, the Interaction Design Lifecycle was completed for a second time. Evaluations from the previous cycle meant there were some more needs and requirements further established which lead to the redesign. Then an interactive version using XD was built. This was then sent to evaluation -> and then development for the final product. The final interaction design can be viewed using this link: 
 
 
 
