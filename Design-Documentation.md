@@ -24,7 +24,9 @@ All the results from the survey can be viewed by this link https://drive.google.
 * 40% thought teams of 4 would be most beneficial to students, 24% teams of 6, 12% half size of the class, 12% teams of 5 and 8% teams of 8. 
 * Most popular types of prizes/rewards after completion of game: 88% end of term party for whole class, 44% excursion for whole class, 40% subject fo choice for the day, 36% extra PE.
 
-The results collected from this user research allowed our team to move forward in the Interaction Design Lifecycle to Design. It is here that we decided to design 3 different prototypes based on the top results received from user research. The end goal of these 3 designs was to test the different elements, designs and concepts with the targeted demographic through user testing. The following 3 designs can be viewed using this link: 
+The results collected from this user research allowed our team to move forward in the Interaction Design Lifecycle to Design. It is here that we decided to design 3 different prototypes based on the top results received from user research. The end goal of these 3 designs was to test the different elements, designs and concepts with the targeted demographic through user testing. The following 3 designs - Tug of war, Space and Volleyball Competition can be viewed using this link: https://drive.google.com/drive/folders/1FOrZNHyxgPwKcxqbTuBB02DxdJttZdED?usp=sharing
+
+As this MVP requires a storyline, the 3 different prototypes were created using storylines to match the most popular sizes of members per team. Space was designed to meet the needs of each team consisting of 4 team members each (40% of results), the Volleyball Competition was designed based off 6 team members per team (24% of results) and Tug of War was designed based off each team being the size of half the class (12% of results). 
 
  
 
