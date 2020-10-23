@@ -51,7 +51,7 @@ Week 6
 
 ***
 
-The concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students.
+The concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. 
 
 Week 7 - 
 
