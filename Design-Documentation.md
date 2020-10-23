@@ -3,6 +3,8 @@ STILL TO ADD IN
 2. Link to the prototype, and instructions for how to deploy and use it, including any login credentials;
 6. References not included in count. Reference in any style, but be consistent.
 
+Conference Poster: https://www.canva.com/design/DAELY5Cl6cs/J-VmdjDrSMDxNKoyDLTd6Q/view?utm_content=DAELY5Cl6cs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink 
+
 Completed:
 3. Summary: what is the problem/opportunity space and how did you address it?
 The problem space/opportunity space discovered consists of school attendance at primary schools, particularly in non-metropolitan areas is lower than desired by the Queensland Education Department. This is attendance where circumstances are not related to unforeseen events. This problem is addressed using a website application where teamwork and a rewards-based system is implemented to overcome poor student attendance in Queensland primary schools of non-metropolitan areas.  
