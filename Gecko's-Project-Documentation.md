@@ -47,22 +47,25 @@ From the user testing, results were analysed and evaluated to understand our nex
 
 # **Ongoing Documentation of Work**
 
-Week 6
+## Week 6
 
 ### Concept Proposal & Establishing Requirements - Interviews and Analysis of Contextual Inquiry
 The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the students responses were consistent in wanting gamification and collaboration elements in the classroom environment as the key motivation for attending classes. 
 
-Week 7 - Continuation of User Research from Week 6
+## Week 7 
+### Continuation of User Research from Week 6
 
 
-
-Week 8 - Designing first medium fidelity prototype
+## Week 8 
+### Designing first medium fidelity prototype
 Based on the first round of research and requirements elicited 
 
-Week 9 - Evaluations(A/B testing and survey) 
+## Week 9
+### Evaluation(A/B testing and survey) 
 
 
-Week 10 - 
+## Week 10
+### 
 Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were 
 
 Week 11 - Implementation of high fidelity prototype
