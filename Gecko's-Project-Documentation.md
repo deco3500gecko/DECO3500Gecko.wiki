@@ -47,7 +47,11 @@ From the user testing, results were analysed and evaluated to understand our nex
 
 # **Ongoing Documentation of Work**
 
-Week 6 - The concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students.
+Week 6
+
+***
+
+The concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students.
 
 Week 7 - 
 
