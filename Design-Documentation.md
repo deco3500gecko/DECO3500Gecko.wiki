@@ -5,11 +5,13 @@ STILL TO ADD IN
 
 Conference Poster: https://www.canva.com/design/DAELY5Cl6cs/J-VmdjDrSMDxNKoyDLTd6Q/view?utm_content=DAELY5Cl6cs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink 
 
-Completed:
-3. Summary: what is the problem/opportunity space and how did you address it?
+Promotional Material: please see the below link to view our website (promotional material):
+http://glennb19.sg-host.com/wp-admin/home
+
+Summary: what is the problem/opportunity space and how did you address it?
 The problem space/opportunity space discovered consists of school attendance at primary schools, particularly in non-metropolitan areas is lower than desired by the Queensland Education Department. This is attendance where circumstances are not related to unforeseen events. This problem is addressed using a website application where teamwork and a rewards-based system is implemented to overcome poor student attendance in Queensland primary schools of non-metropolitan areas.  
 
-4. Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
 
 The design process used throughout this project was the Interaction Design Lifecycle where 4 stages are involved: 1. identify needs/establish requirements, 2. (Re) Design, 3. build interaction versions (prototypes), 4. evaluate. From here the cycle either continues for another round or X amount of rounds, or can go onto the final prototype. Our project utilised the cycle twice. The first cycle consisted of deciphering the ‘must have’ and ‘nice to have’ features of the MVP, user research, designing 3 different concepts, building 3 prototypes and evaluating these 3 different prototypes using user testing. The next cycle was used to further refine cycle 1 and it’s evaluation to create a final prototype which could be used for development. 
 
@@ -26,7 +28,7 @@ Once all the quantitative and qualitative research was complete, a final prototy
 
 The link to the final design interactive prototype on XD can be accessed here (THIS IS NOT THE FINAL PROTOTYPE FOR THE COURSE): https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen There is also no log in details, just press login. 
 
-5. Include a list of who did what in the project.
+Include a list of who did what in the project.
    1. Secondary Research: Sophia, Sam and Branden 
    2. Uses Cases: ___to be done___
    3. Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and 
@@ -36,6 +38,8 @@ The link to the final design interactive prototype on XD can be accessed here (T
       pages), Tina (tug of war x3 pages)
    6. User testing: Sam and Sophia 
    7. Final design prototype: Sophia 
+   8. Poster: Sam 
+   9. Promotional Material - Website: Sophia 
 
  
  
