@@ -1,9 +1,3 @@
-Welcome to the classBuddy wiki!
-
-Link to Promotional Material
-
-Link to prototype and how to deploy it
-
 # How to Deploy the Prototype
 
 Our prototype uses CodeIgniter, a rapid web development framework for PHP. In order to deploy the prototype, 
