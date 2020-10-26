@@ -26,4 +26,36 @@ Our prototype uses CodeIgniter, a rapid web development framework for PHP. In or
 
 5. To access and use the prototype, type localhost/name_of_your_folder in your browser URL.
 
+
+# How to Use the Prototype
+
+This prototype is designed to be used primarily by teachers and to be displayed to classroom via a projector or large screen. Students of the class cannot directly interact with the prototype, but their actions will impact several outcomes. Hence, many of the features implemented in the prototype are designed for the teacher. It is also designed to be used in a short period at the start of the day, where teachers will typically do a roll call. There are four main pages: Dashboard, Classes, Teams, and Rewards.
+
+## Dashboard
+
 ![project](https://user-images.githubusercontent.com/45459833/97136229-497afa80-179e-11eb-8671-4cc89b383584.JPG)
+
+The Dashboard page will be the main page where both the teacher and the students will interact with the system. It is the page where the teacher will do a roll call. It is also the place where students will be able to see the progress of their attendance. After completing the roll call, a bar chart will appear showing the day's attendance rates.
+
+![barchart](https://user-images.githubusercontent.com/45459833/97139187-a7f7a700-17a5-11eb-91c6-17b3b568c10a.JPG)
+
+Furthermore, the position of the rockets, which represents the teams, will change by moving closer to the moon/planet. The teacher will be able to change the classroom and the date when completing the roll call.
+
+## Classes
+
+![classes](https://user-images.githubusercontent.com/45459833/97139633-a9759f00-17a6-11eb-8adf-0e1bb43a8517.JPG)
+
+The Classes page shows a summarised description of the students from each class. The teacher is able to add/delete students and edit student information.
+
+## Teams
+
+![teams](https://user-images.githubusercontent.com/45459833/97139844-1b4de880-17a7-11eb-96f0-2a674bef154f.JPG)
+
+The Teams page shows each of the teams for each class. The teacher is able to add/delete teams, edit team information, and change team members.
+
+## Rewards
+
+![rewards](https://user-images.githubusercontent.com/45459833/97139956-6962ec00-17a7-11eb-8aa9-499077884e8f.JPG)
+
+The Rewards page shows the rewards that the students can earn. Each win a team earns results in a reward they can redeem. This page, along with the Dashboard, may be displayed to the students. The teacher can add/remove rewards and redeem rewards.
+
