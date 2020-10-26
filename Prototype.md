@@ -27,7 +27,7 @@ This prototype is designed to be used primarily by teachers and to be displayed 
 
 ## Dashboard
 
-![project](https://user-images.githubusercontent.com/45459833/97136229-497afa80-179e-11eb-8671-4cc89b383584.JPG)
+![dashboard](https://user-images.githubusercontent.com/45459833/97159062-09c80900-17c6-11eb-8901-8e1c5d63c60d.JPG)
 
 The Dashboard page will be the main page where both the teacher and the students will interact with the system. It is the page where the teacher will do a roll call. It is also the place where students will be able to see the progress of their attendance. After completing the roll call, a bar chart will appear showing the day's attendance rates.
 
