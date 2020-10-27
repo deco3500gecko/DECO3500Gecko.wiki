@@ -89,6 +89,7 @@ At the stand-up meeting, as recommended by our advisor due to time constraints a
 ## Week 9
 ### Designing alternatives - 3 medium fidelity prototypes
 Actions Identified: Design of 3 medium fidelity prototypes
+
 Space X Marks The Spot: 
 ![image](https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png)
 
