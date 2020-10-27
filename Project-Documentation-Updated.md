@@ -87,13 +87,13 @@ At the stand-up meeting, as recommended by our advisor due to time constraints a
 
 ## Week 9
 ### Designing alternatives - 3 medium fidelity prototypes
-Actions Identified: Design of 3 medium fidelity prototypes:
-Space X Marks The Spot: ![image](https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png)
-InterNet Ball: ![image](https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png)
-Tug O' War: ![image](https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png)
-
-
-
+Actions Identified: Design of 3 medium fidelity prototypes
+Space X Marks The Spot: 
+![image](https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png)
+InterNet Ball: 
+![image](https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png)
+Tug O' War: 
+![image](https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png)
 
 ## Week 10
 ### Evaluation(A/B Testing and Survey w/ open-ended questionnaire)
