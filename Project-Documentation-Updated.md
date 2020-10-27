@@ -53,7 +53,9 @@ The preliminary interviews conducted in the lead up to our concept proposal help
 (i) Games(playing with peers); and
 (ii) Interaction with peers(collaboration),
 This is seen from excerpts from our further interviews. Identifying information were all anonymised as stated in the heading:
-![Interview 2](WikiImageAssets/Screen Shot 2020-10-27 at 9.23.20 AM.png)
+Interview 2: ![image](https://user-images.githubusercontent.com/70739980/97248196-31f24f00-183c-11eb-8b65-00f3f0d2ceaf.png)
+Interview 3: ![image](https://user-images.githubusercontent.com/70739980/97248315-7e3d8f00-183c-11eb-9df1-a1d30ab33a31.png)
+
 Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
 The ubiquity of computers in schools, even in rural schools meant that at minimum, classes would have access to one desktop accessible by a teacher, if not smartphones. The design of the application would be such that the teacher would be the primary user, with the core features being interactive with the students, taking into account that not all schools may have the benefit of access to a large number of computers for multiple classes at once. Hence, due to the tight time constraints acknowledged of the development cycle within the semester, it was deemed early on that a web application would be an extremely likely candidate in ANY case. 
 ****Week 6 standup: In week 6, the team conducted our internal stand-up. Based on our early assessment of the technological stack, we set aside time for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise. Seeing divergence of web development skillsets, it was initially agreed upon on a neutral web framework and time was set aside for learning.
