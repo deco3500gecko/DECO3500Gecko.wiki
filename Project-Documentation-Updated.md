@@ -46,20 +46,25 @@ https://1drv.ms/x/s!Aog3k5tZJN2iiDUn4hEszcDycT4b?e=zT2Twa
 From the user testing, results were analysed and evaluated to understand our nexts steps of the Interaction Design Lifecycle. It was decided that one more final design prototype would be needed before moving on to development. This would ultimately allow for all the design elements and evaluations of the 3 previous prototypes and user testing to be placed in one final refined design. Thus, the Interaction Design Lifecycle was completed for a second time. Evaluations from the previous cycle meant there were some more needs and requirements further established which lead to the redesign. Then an interactive version using XD was built. This was then sent to evaluation -> and then development for the final product. The final interaction design can be viewed using this link: https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen. 
 
 # **Ongoing Documentation of Work**
-Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein.
+Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. Thus, it shall be a summary of (a) Task Identfied; and (b) Actions taken pursuant to task identified. 
+Thus, the results from each stage of the design lifecycle will also be summarised in order to provide a complete picture. It is necessary in spite of the wish to _"reduce documentation load"_ that this document still gives a broad picture overall. 
 ## Week 6(Summary)
 ### Concept Proposal & Establishing Requirements - Interviews and Analysis of Contextual Inquiry
-The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the students responses were consistent in their desire of:
+**_Task Identified: Conduct of further interviews_**
+As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage.
+**_Action: Conduct of Interviews 
+The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the student responses were consistent in their desire of:
 (i) Games(playing with peers); and
 (ii) Interaction with peers(collaboration),
-This is seen from excerpts from our further interviews. Identifying information were all anonymised as stated in the heading:
-Interview 2: ![image](https://user-images.githubusercontent.com/70739980/97248196-31f24f00-183c-11eb-8b65-00f3f0d2ceaf.png)
-Interview 3: ![image](https://user-images.githubusercontent.com/70739980/97248315-7e3d8f00-183c-11eb-9df1-a1d30ab33a31.png)
-
+This is seen from excerpts from our conducted interviews. Identifying information were all anonymised as stated in the heading:
+Excerpts from interviews can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
+****Disclaimer and data privacy protection measures are as outlined in the header
 Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
+**_Action: Early Determination of Platform(reasons)
 The ubiquity of computers in schools, even in rural schools meant that at minimum, classes would have access to one desktop accessible by a teacher, if not smartphones. The design of the application would be such that the teacher would be the primary user, with the core features being interactive with the students, taking into account that not all schools may have the benefit of access to a large number of computers for multiple classes at once. Hence, due to the tight time constraints acknowledged of the development cycle within the semester, it was deemed early on that a web application would be an extremely likely candidate in ANY case. 
 ****Week 6 standup: In week 6, the team conducted our internal stand-up. Based on our early assessment of the technological stack, we set aside time for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise. Seeing divergence of web development skillsets, it was initially agreed upon on a neutral web framework and time was set aside for learning.
-Having explained the reasons for being able to decide on our application platform early on, 
+Having explained the reasons for being able to decide on our application platform early on, we first committed and pushed a Django boilerplate to the Git at the end of week 5(Towards start of Week 6): ![image](https://user-images.githubusercontent.com/70739980/97250974-02dedc00-1842-11eb-8516-c8fa40c0493f.png)
+
 Additionally, user research also ran concurrently by the design team and surveys were conducted on 
 ## Week 7 
 ### Continuation of User Research from Week 6
@@ -67,7 +72,7 @@ Based on the analysis of our contextual inquiry, in that a large motivation for 
 ![](https://imgur.com/w7TB4Fd)
 Based on this analysis, and further supported by results from our survey: [link] we were able to guide our prototype design with the following features(primary features prefixed by *):
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles of game design.[Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61.](https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
-* *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. The survey results indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc. :
+* *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. The survey results indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
 ![](https://imgur.com/8tQNkay)  
 This pertains to the _Freedom of choice_ gamification principle, to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
 * Student Analytics - Teachers would be able to track their students overall attendance pursuant to the entire idea of improving class attendance through integrating their personal educational strategies with the application.
