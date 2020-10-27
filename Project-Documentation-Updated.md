@@ -83,6 +83,7 @@ The teachers would be able to edit teams with add/delete privileges with this fe
 ## Week 8 
 ### Designing first medium fidelity prototype
 Based on the first round of research and requirements elicited, a medium fidelity prototype was created and first created.
+[Reminder Ask Sophia for Week 8 XD Prototype] 
 At the stand-up meeting, as recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative, we proceeded along that route, deeming it suitable for our purposes. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
 
 ## Week 9
@@ -90,8 +91,10 @@ At the stand-up meeting, as recommended by our advisor due to time constraints a
 Actions Identified: Design of 3 medium fidelity prototypes
 Space X Marks The Spot: 
 ![image](https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png)
+
 InterNet Ball: 
 ![image](https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png)
+
 Tug O' War: 
 ![image](https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png)
 
