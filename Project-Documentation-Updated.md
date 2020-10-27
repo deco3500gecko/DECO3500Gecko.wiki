@@ -48,11 +48,10 @@ From the user testing, results were analysed and evaluated to understand our nex
 # **Ongoing Documentation of Work**
 Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. Thus, it shall be a summary of (a) Task Identfied; and (b) Actions taken pursuant to task identified. 
 Thus, the results from each stage of the design lifecycle will also be summarised in order to provide a complete picture. It is necessary in spite of the wish to _"reduce documentation load"_ that this document still gives a broad picture overall. 
-## Week 6(Summary)
-### Concept Proposal & Establishing Requirements - Interviews and Analysis of Contextual Inquiry
-**_Task Identified: Conduct of further interviews_**
+## Week 6 [Concept Proposal & Establishing Requirements - Contextual Inquiry(Interviews)]
+###**_Task Identified: Conduct of further interviews_**
 As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage.
-**_Action: Conduct of Interviews 
+###**_Action Identified: Conduct of Interviews 
 The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the student responses were consistent in their desire of:
 (i) Games(playing with peers); and
 (ii) Interaction with peers(collaboration),
@@ -60,17 +59,18 @@ This is seen from excerpts from our conducted interviews. Identifying informatio
 Excerpts from interviews can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
 ****Disclaimer and data privacy protection measures are as outlined in the header
 Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
-**_Action: Early Determination of Platform(reasons)
+###**_Action Identified: Early Determination of Platform(reasons)_**
 The ubiquity of computers in schools, even in rural schools meant that at minimum, classes would have access to one desktop accessible by a teacher, if not smartphones. The design of the application would be such that the teacher would be the primary user, with the core features being interactive with the students, taking into account that not all schools may have the benefit of access to a large number of computers for multiple classes at once. Hence, due to the tight time constraints acknowledged of the development cycle within the semester, it was deemed early on that a web application would be an extremely likely candidate in ANY case. 
-****Week 6 standup: In week 6, the team conducted our internal stand-up. Based on our early assessment of the technological stack, we set aside time for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise. Seeing divergence of web development skillsets, it was initially agreed upon on a neutral web framework and time was set aside for learning.
-Having explained the reasons for being able to decide on our application platform early on, we first committed and pushed a Django boilerplate to the Git at the end of week 5(Towards start of Week 6): ![image](https://user-images.githubusercontent.com/70739980/97250974-02dedc00-1842-11eb-8516-c8fa40c0493f.png)
+###**_Action Identified: Early Determination of Platform(reasons)_**
+Based on our early assessment of the technological stack, we set aside time for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise. Seeing divergence of web development skillsets, it was initially agreed upon on a neutral web framework and time was set aside for learning.
+Having explained the reasons for being able to decide on our application platform early on, we first committed and pushed a Django boilerplate to the Git at the end of week 5(Towards start of Week 6): ![image](https://user-images.githubusercontent.com/70739980/97250974-02dedc00-1842-11eb-8516-c8fa40c0493f.png) 
+****Commit logs of this push with all the Django files were LOST unfortunately, due to a merge conflict that happened and with some problems discovered in a subsequent push of code, one of the members fixed it with some troubleshooting online but did not realise the fix would wipe the logs  and overwrite all commit messages. 
 
-Additionally, user research also ran concurrently by the design team and surveys were conducted on 
-## Week 7 
+## Week 7[Establishing Requirements - Analysis of Contextual Inquiry]
 ### Continuation of User Research from Week 6
-Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram:
+Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram we conceptualized:
 ![](https://imgur.com/w7TB4Fd)
-Based on this analysis, and further supported by results from our survey: [link] we were able to guide our prototype design with the following features(primary features prefixed by *):
+Based on this analysis, and further supported by results from our survey: [link] we were able to guide our prototype design with the following features(primary "MUST HAVE" features prefixed by *):
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles of game design.[Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61.](https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
 * *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. The survey results indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
 ![](https://imgur.com/8tQNkay)  
@@ -87,6 +87,15 @@ At the stand-up meeting, as recommended by our advisor due to time constraints a
 
 ## Week 9
 ### Designing alternatives - 3 medium fidelity prototypes
+Actions Identified: Design of 3 medium fidelity prototypes:
+Space X Marks The Spot
+![image](https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png)
+InterNet Ball
+![image](https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png)
+Tug O' War
+![image](https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png)
+
+
 
 
 ## Week 10
