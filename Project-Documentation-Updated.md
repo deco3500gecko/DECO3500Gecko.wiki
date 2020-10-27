@@ -77,7 +77,7 @@ Based on this analysis, and further supported by results from our survey: [link]
 This pertains to the _Freedom of choice_ gamification principle, to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
 * Student Analytics - Teachers would be able to track their students overall attendance pursuant to the entire idea of improving class attendance through integrating their personal educational strategies with the application.
 * Team manager - As required, for teachers to lock in the teams, subsidiary to the roll call feature. Teams of 4 were found to be the majority preference:
-![]https://imgur.com/pKqaMXZ
+![image](https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png)
 The teachers would be able to edit teams with add/delete privileges with this feature.
 
 ## Week 8 
