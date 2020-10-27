@@ -68,7 +68,7 @@ Having explained the reasons for being able to decide on our application platfor
 
 ## Week 7[Establishing Requirements - Analysis of Contextual Inquiry]
 ### Continuation of User Research from Week 6
-Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram we conceptualized:
+Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram we conceptualised:
 ![](https://imgur.com/w7TB4Fd)
 Based on this analysis, and further supported by results from our survey: [link] we were able to guide our prototype design with the following features(primary "MUST HAVE" features prefixed by *):
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles of game design.[Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61.](https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
@@ -80,8 +80,8 @@ This pertains to the _Freedom of choice_ gamification principle, to an extent le
 ![image](https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png)
 The teachers would be able to edit teams with add/delete privileges with this feature.
 
-## Week 8 
-### Designing first medium fidelity prototype
+## Week 8 - [Designing first medium fidelity prototype]
+###**_Task Identified: Consolidate all 
 Based on the first round of research and requirements elicited, a medium fidelity prototype was created and first created.
 [Reminder Ask Sophia for Week 8 XD Prototype] 
 At the stand-up meeting, as recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative, we proceeded along that route, deeming it suitable for our purposes. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
@@ -101,8 +101,12 @@ Tug O' War:
 
 ## Week 10
 ### Evaluation(A/B Testing and Survey w/ open-ended questionnaire)
-Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were 
+Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were put to A/B testing with open-ended questionnaires asking each user their reasons for every preference they make. 
+![image](https://user-images.githubusercontent.com/70739980/97258869-64a84180-1854-11eb-8114-ee87558c89f9.png)
+The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
+[Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
 
-Week 11 - Implementation of high fidelity prototype
+##Week 11 - Implementation of high fidelity prototype
+###I
 
-Week 12 - Evaluations
+##Week 12 - Evaluations
