@@ -60,11 +60,10 @@ Example:![image](https://user-images.githubusercontent.com/70739980/97396169-7f9
 
 Identifying information were all anonymised as stated in the heading:
 Excerpts from interviews can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
-****Disclaimer and data privacy protection measures are as outlined in the header
+
 Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
-###**_Action Identified: Early Determination of Platform(reasons)_**
+### **_Action Identified: Early Determination of Platform(reasons)_**
 The ubiquity of computers in schools, even in rural schools meant that at minimum, classes would have access to one desktop accessible by a teacher, if not smartphones. The design of the application would be such that the teacher would be the primary user, with the core features being interactive with the students, taking into account that not all schools may have the benefit of access to a large number of computers for multiple classes at once. Hence, due to the tight time constraints acknowledged of the development cycle within the semester, it was deemed early on that a web application would be an extremely likely candidate in ANY case. 
-###**_Action Identified: Early Determination of Platform(reasons)_**
 Based on our early assessment of the technological stack, we set aside time for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise. Seeing divergence of web development skillsets, it was initially agreed upon on a neutral web framework and time was set aside for learning.
 Having explained the reasons for being able to decide on our application platform early on, we first committed and pushed a Django boilerplate to the Git at the end of week 5(Towards start of Week 6): ![image](https://user-images.githubusercontent.com/70739980/97250974-02dedc00-1842-11eb-8516-c8fa40c0493f.png) 
 ****Commit logs of this push with all the Django files were LOST unfortunately, due to a merge conflict that happened and with some problems discovered in a subsequent push of code, one of the members fixed it with some troubleshooting online but did not realise the fix would wipe the logs  and overwrite all commit messages. 
