@@ -55,7 +55,10 @@ As part of the Establishing Requirements cycle, we chose interviews to be the pr
 The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the student responses were consistent in their desire of:
 (i) Games(playing with peers); and
 (ii) Interaction with peers(collaboration),
-This is seen from excerpts from our conducted interviews. Identifying information were all anonymised as stated in the heading:
+This is seen from excerpts from our conducted interviews. 
+Example:![Example Interview Data Gathered](![image](https://user-images.githubusercontent.com/70739980/97396169-7f94b780-1921-11eb-9cbb-3091aac4e6df.png))
+
+Identifying information were all anonymised as stated in the heading:
 Excerpts from interviews can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
 ****Disclaimer and data privacy protection measures are as outlined in the header
 Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
