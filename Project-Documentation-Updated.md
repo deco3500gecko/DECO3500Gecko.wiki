@@ -56,7 +56,7 @@ The preliminary interviews conducted in the lead up to our concept proposal help
 (i) Games(playing with peers); and
 (ii) Interaction with peers(collaboration),
 This is seen from excerpts from our conducted interviews. 
-Example:![Example Interview Data Gathered](![image](https://user-images.githubusercontent.com/70739980/97396169-7f94b780-1921-11eb-9cbb-3091aac4e6df.png))
+Example:![image](https://user-images.githubusercontent.com/70739980/97396169-7f94b780-1921-11eb-9cbb-3091aac4e6df.png)
 
 Identifying information were all anonymised as stated in the heading:
 Excerpts from interviews can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
