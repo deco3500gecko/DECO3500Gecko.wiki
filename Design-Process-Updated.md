@@ -1,6 +1,6 @@
 **Interaction Design Lifecycle**
-Team Gecko's has used the Interaction Design Lifecyle method as a guide throughout the project to complete the design of Class Buddy.
-The Interaction Design Lifecycle is firstly  
+Team Gecko follows the Interaction Design Lifecyle method as a guide throughout the project to complete the design of Class Buddy:
+<img src="![image](https://user-images.githubusercontent.com/70739980/97540280-631a7d00-19fe-11eb-9668-4b489f537614.png)" width="500" height="500">[Interaction Design Lifecycle Diagram](Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 )
 
 The first step of the Interaction Design Lifecycle completed was to identify needs/establish requirements of the application for the targeted demographic and stakeholders of the product. This step involved a few different sections. Initially we used Notion, an all in 1 application which provides management components such as roadmaps, kanban boards, wikis, meeting notes, calendars and reminders to get this process started. After a few discussions, it was decided that we would need "Must Have" and "Nice to Have" features which would ultimately makeup our roadmap to a MVP. The must have features we decided upon included: 
 1. Teachers Roll Call Page: list of students in the class who can be checked off for attendance each day in class.
@@ -90,7 +90,7 @@ The teachers would be able to edit teams with add/delete privileges with this fe
 ###**_Task Identified: Consolidate all 
 Based on the first round of research and requirements elicited, a medium fidelity prototype was created and first created.
 [Reminder Ask Sophia for Week 8 XD Prototype] 
-At the stand-up meeting, as recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative, we proceeded along that route, deeming it suitable for our purposes. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
+Due to time constraints recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
 
 ## Week 9
 ### Designing alternatives - 3 medium fidelity prototypes
