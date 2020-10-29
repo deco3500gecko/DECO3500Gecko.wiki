@@ -15,9 +15,9 @@ The design process used throughout this project was the Interaction Design Lifec
 
 The top-level narrative of our design for this project was carried out using a range of techniques to understand the core story elements of the MVP. These included defining the targeted demographic, setting (gamification concept), plot (storyline and experience for the user) and resolution (what outcomes are formed from this application). A range of quantitative and secondary research from previous studies and well known sites such as The Queensland Education Department was used to help define the issue and target demographic of this application. From this the targeted demographic (teachers and students) was established upon. Personas for these users were then documented and can be viewed here: 
 
-<img src="https://user-images.githubusercontent.com/45459833/97552637-3c6d3e00-1a20-11eb-8b3b-9c11c73cc353.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/45459833/97552637-3c6d3e00-1a20-11eb-8b3b-9c11c73cc353.png" width="400" height="300">
 
-<img src="https://user-images.githubusercontent.com/70739980/97553805-dcbb6680-1a10-11eb-9271-fd2f24e8c65a.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97553805-dcbb6680-1a10-11eb-9271-fd2f24e8c65a.png" width="400" height="300">
 
 Scenario's for these users were also created and can be viewed using this link https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing. 
 
