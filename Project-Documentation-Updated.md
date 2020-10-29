@@ -1,5 +1,6 @@
 **Interaction Design Lifecycle**
-Team Gecko's has used the Interaction Design Lifecyle method as a guide throughout the project to complete the design of Class Buddy. 
+Team Gecko's has used the Interaction Design Lifecyle method as a guide throughout the project to complete the design of Class Buddy.
+The Interaction Design Lifecycle is firstly  
 
 The first step of the Interaction Design Lifecycle completed was to identify needs/establish requirements of the application for the targeted demographic and stakeholders of the product. This step involved a few different sections. Initially we used Notion, an all in 1 application which provides management components such as roadmaps, kanban boards, wikis, meeting notes, calendars and reminders to get this process started. After a few discussions, it was decided that we would need "Must Have" and "Nice to Have" features which would ultimately makeup our roadmap to a MVP. The must have features we decided upon included: 
 1. Teachers Roll Call Page: list of students in the class who can be checked off for attendance each day in class.
