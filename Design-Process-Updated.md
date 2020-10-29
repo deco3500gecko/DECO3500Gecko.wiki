@@ -49,7 +49,7 @@ From the user testing, results were analysed and evaluated to understand our nex
 
 # **Design Process**
 Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. Thus, it shall be a summary of (a) Task Identfied; and (b) Actions taken pursuant to task identified. 
-Thus, the results from each stage of the design lifecycle will also be summarised in order to provide a complete picture. It is necessary in spite of the wish to _"reduce documentation load"_ that this document still gives a broad picture overall. 
+
 ## Week 6 [Concept Proposal & Establishing Requirements - Contextual Inquiry(Interviews)]
 ### **_Task Identified: Conduct of further interviews_**
 As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage.
