@@ -95,6 +95,7 @@ Actions Identified: Design of 3 medium fidelity prototypes
 
 Space X Marks The Spot: 
 ![image](https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png)
+<img src="https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png" width="500" height="300">
 
 InterNet Ball: 
 ![image](https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png)
