@@ -48,7 +48,7 @@ https://1drv.ms/x/s!Aog3k5tZJN2iiDUn4hEszcDycT4b?e=zT2Twa
 From the user testing, results were analysed and evaluated to understand our nexts steps of the Interaction Design Lifecycle. It was decided that one more final design prototype would be needed before moving on to development. This would ultimately allow for all the design elements and evaluations of the 3 previous prototypes and user testing to be placed in one final refined design. Thus, the Interaction Design Lifecycle was completed for a second time. Evaluations from the previous cycle meant there were some more needs and requirements further established which lead to the redesign. Then an interactive version using XD was built. This was then sent to evaluation -> and then development for the final product. The final interaction design can be viewed using this link: https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen. 
 
 # **Design Process**
-Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. Thus, it shall be a summary of (a) Task Identfied; and (b) Actions taken pursuant to task identified. 
+Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. 
 
 ## Week 6 [Concept Proposal & Establishing Requirements - Contextual Inquiry(Interviews)]
 ### **_Task Identified: Conduct of further interviews_**
@@ -60,9 +60,8 @@ The preliminary interviews conducted in the lead up to our concept proposal help
 This is seen from excerpts from our conducted interviews. 
 Example:
 <img src="https://user-images.githubusercontent.com/70739980/97396169-7f94b780-1921-11eb-9cbb-3091aac4e6df.png" width="500" height="300">
-
-Identifying information were all anonymised as stated in the heading:
-Excerpts from interviews can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
+*Identifying information were all anonymised as stated in the heading:
+Full excerpts from the interview process can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
 
 Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
 ### **_Action Identified: Early Determination of Platform(reasons)_**
@@ -113,10 +112,12 @@ Based on the second round of user research and the user responses from the surve
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
 [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
 
-##Week 11 - Implementation of high fidelity prototype
-###I
+##Week 11 
+###Implementation of high-fidelity prototype
 
-##Week 12 - Evaluations
+
+##Week 12
+###Implementation of high-fidelity prototype 
 
 References:
 [1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
