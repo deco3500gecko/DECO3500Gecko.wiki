@@ -26,18 +26,22 @@ Once all the quantitative and qualitative research was complete, a final prototy
 
 The link to the final design interactive prototype on XD can be accessed here (not the final prototype for the course): https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen There is also no log in details, just press login. 
 
-Include a list of who did what in the project.
-   1. Secondary Research: Sophia, Sam and Branden 
-   2. Uses Cases: ___to be done___
+Lastly, to conclude we have included a list of who did what in the project:
+   1. Interviews with both teachers and students: Sophia and Sam
+   2. Secondary Research: Sophia, Sam and Branden 
+   3. Uses Cases: Sophia
+   4. Scenarios: Sophia
    3. Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and 
       Tina
    4. User research: Sophia, Sam, Branden 
    5. Design versions x3: Sophia (volleyball x18 pages), Branden (space x7 
-      pages), Tina (tug of war x3 pages)
+      pages), Tina (tug of war x2 pages)
    6. User testing: Sam and Sophia 
-   7. Final design prototype: Sophia 
-   8. Poster: Sam 
+   7. Final design XD prototype: Sophia 
+   8. Proof of concept prototype: Sam and Branden
+   8. Poster: Sam, Branden and Sophia 
    9. Promotional Material - Website: Sophia 
+  10. Wiki Documentation: Sophia, Branden and Sam
 
  
  
