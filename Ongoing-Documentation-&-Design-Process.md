@@ -2,6 +2,7 @@
 Team Gecko follows the Interaction Design Lifecyle[1] method as a guide throughout the project to complete the design of Class Buddy:
 
 <img src="https://user-images.githubusercontent.com/70739980/97540573-cad0c800-19fe-11eb-8fdc-6ef9ff3d21c5.png" width="500" height="200">
+
 All the design work completed towards the application was carried out on a week to week basis from the beginning of September to mid October 2020. Essentially the team worked in fortnight sprints where the first sprint ran from 1st September - 15th September, second sprint: 16th September - 30th October and the last sprint was completed in one week from the 1st October to 8th October.
 # **Design Process**
 Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein and is detailed below from Week 6 - 12. In addition to the design process, the heuristic used for managing meeting outcomes and work documentations can be summarised in two parts :**_(i) Task Identified_** and **_(ii) Action Identified_**. 
@@ -50,7 +51,7 @@ Based on the analysis of our contextual inquiry, in that a large motivation for 
 ### **_Task Identified: Conduct of User Survey_**
 Based on this analysis, and further supported by results from our survey and user personas: 
 
-[Survey Round 1] Summary of results: [Summary] (https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB)
+[Survey Round 1] Summary of results: [Summary](https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB)
 
 The survey results in particular indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
 
@@ -67,7 +68,6 @@ User personas were also created to help in defining a top-level narrative for ou
 Scenario's for these users were also created and can be viewed using this link https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing. 
 
 ### **_Action Identified: Based on analysis, arrive at features_**
-We were able to guide our prototype design with the following features(primary "MUST HAVE" features prefixed by *):
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
 * *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. 
 This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
