@@ -117,8 +117,7 @@ The responses were garnered from students of personal contacts and additionally,
 Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were put to A/B testing with open-ended questionnaires asking each user their reasons for every preference they make. E.g For the roll call's game feature concept:
  
 <img src="https://user-images.githubusercontent.com/70739980/97258869-64a84180-1854-11eb-8114-ee87558c89f9.png" width="500" height="300">
-The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
-[Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
+The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here: [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
 
 ## Week 11
 ### Implementation of high-fidelity prototype
