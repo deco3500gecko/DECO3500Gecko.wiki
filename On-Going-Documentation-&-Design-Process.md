@@ -111,7 +111,7 @@ Based on this analysis, and further supported by results from our survey and use
 
 The survey results in particular indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
 
-<img src="https://user-images.githubusercontent.com/70739980/97760789-f2c74500-1b3e-11eb-8c28-d8f38ac0d348.pn" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97760789-f2c74500-1b3e-11eb-8c28-d8f38ac0d348.png" width="500" height="300">
 
 ### **_Action Identified: Conduct of User Survey and Construct of User Personas_**
 
