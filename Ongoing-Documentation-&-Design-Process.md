@@ -12,7 +12,7 @@ As per task allocations, the list of contributions according to each week is gen
 Team Gecko conducted out first internal Standup meeting at the **start** of Week 6, given the unique nature of the circumstances surrounding this semester, as well as the inherent restrictions in the type of requirements gathering methods at our disposal, the goal was thus to pick  a requirements gathering method(interviews) and conduct it as soon as possible. 
 ### **_Task Identified: Deciding of Inquiry Method_**
 As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage after some debate as we saw that it would be important to gather as much qualitative data starting as early on as possible, as it would be hard to source for participants, even more so that we wanted participants of a particular demographic(primary schools teachers and students(metropolitan and rural). 
-### **_Action Identified: Conduct of Interviews 
+### **_Action Identified: Conduct of Interviews_** 
 The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the student responses were consistent in their desire of:
 (i) Games(playing with peers); and
 (ii) Interaction with peers(collaboration),
@@ -88,10 +88,10 @@ Due to time constraints recommended by our advisor due to time constraints again
 At this point in time, we also make the decision to pivot from our old choice of framework[Django] to CodeIgniter as it was discovered that rather than have pick a neutral framework in which no team member has any experience, in light of the time constraints, it is better choose a technology that at least one member has familiarity with. 
 
 ## Week 9 - [Designing Alternatives]
-###**_Task Identified: Designing alternatives - Plan for 3 medium fidelity prototypes for A/B testing_**
+### **_Task Identified: Designing alternatives - Plan for 3 medium fidelity prototypes for A/B testing_**
 The plan was made for 3 medium fidelity prototypes. The prototypes would minimally have the core features such as 
 
-###**_Action Identified: Design of 3 medium fidelity prototypes_**
+### **_Action Identified: Design of 3 medium fidelity prototypes_**
 3 Medium fidelity prototypes were designed. The "game" feature of the roll calls are as shown in the links below: 
 
 InterNet Ball: [ Proto_1 InterNet ball](https://xd.adobe.com/view/ec46db1d-7b64-407e-b1a0-8417727c13cc-b915/)
