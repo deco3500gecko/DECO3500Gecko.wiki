@@ -121,7 +121,7 @@ Tug O' War:
 ## Week 10
 ### Evaluation(A/B Testing and Survey w/ open-ended questionnaire)
 The responses were garnered from students of personal contacts(Whatsapp) and additionally, from teachers. For teachers, the surveys were posted on the Queensland Primary School teachers facebook group in order to garner responses within a short frame of time:
-<img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="300" height="500">
 Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were put to A/B testing with open-ended questionnaires asking each user their reasons for every preference they make. 
 <img src="https://user-images.githubusercontent.com/70739980/97258869-64a84180-1854-11eb-8114-ee87558c89f9.png" width="500" height="300">
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
