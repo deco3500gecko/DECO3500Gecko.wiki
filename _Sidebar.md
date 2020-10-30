@@ -1,3 +1,7 @@
+### [Home](https://github.com/deco3500gecko/DECO3500Gecko/wiki)
+
+[Promotional Material](https://github.com/deco3500gecko/DECO3500Gecko/wiki#promotional-material)
+
 ### [Design Process](https://github.com/deco3500gecko/DECO3500Gecko/wiki/Design-Process-Updated)
 
 [Interaction Design Lifecycle](https://github.com/deco3500gecko/DECO3500Gecko/wiki/Design-Process-Updated#interaction-design-lifecycle)
