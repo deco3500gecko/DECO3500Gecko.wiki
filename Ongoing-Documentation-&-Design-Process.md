@@ -50,7 +50,7 @@ Based on the analysis of our contextual inquiry, in that a large motivation for 
 ### **_Task Identified: Conduct of User Survey_**
 Based on this analysis, and further supported by results from our survey and user personas: 
 
-[Survey Round 1] Summary of results: (https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB)
+[Survey Round 1] Summary of results: [Summary] (https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB)
 
 The survey results in particular indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
 
