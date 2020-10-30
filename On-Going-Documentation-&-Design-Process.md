@@ -98,17 +98,37 @@ Applying some heuristics of the Activity Theory[2] to our data(both interview re
 
 <img src="https://user-images.githubusercontent.com/70739980/97757456-bc39fc00-1b37-11eb-8a2c-f14df85b4acd.png" width="500" height="300">
 
-Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram we conceptualised:
-<img src="https://user-images.githubusercontent.com/70739980/97398223-c684ac00-1925-11eb-9469-b60f30004e88.png" width="500" height="300">
-Based on this analysis, and further supported by results from our survey: 
 
-[Survey Round 1](https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB)
+### **_Task Identified: Analyse data according to chosen framework(Activity Theory)_**
+Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram we conceptualised:
+
+<img src="https://user-images.githubusercontent.com/70739980/97398223-c684ac00-1925-11eb-9469-b60f30004e88.png" width="500" height="300">
+
+### **_Task Identified: Conduct of User Survey_**
+Based on this analysis, and further supported by results from our survey and user personas: 
+
+[Survey Round 1] Summary of results: (https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB)
+
+The survey results in particular indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
+
+<img src="https://user-images.githubusercontent.com/70739980/97398223-c684ac00-1925-11eb-9469-b60f30004e88.png" width="500" height="300">
+![](https://imgur.com/8tQNkay)  
+
+### **_Action Identified: Conduct of User Survey_**
+
+User personas were also created to help in defining a top-level narrative for our requirements, and also to support the analysis results of our data:
+
+<img src="https://user-images.githubusercontent.com/70739980/97557439-bcda7180-1a15-11eb-86c7-6823a1baba94.png" width="400" height="500">
+
+<img src="https://user-images.githubusercontent.com/70739980/97557456-c4017f80-1a15-11eb-940c-76d680ea2ca4.png" width="400" height="500">
+
+Scenario's for these users were also created and can be viewed using this link https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing. 
 
 We were able to guide our prototype design with the following features(primary "MUST HAVE" features prefixed by *):
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
-* *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. The survey results indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
-![](https://imgur.com/8tQNkay)  
-This pertains to the _Freedom of choice_ gamification principle, to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
+* *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. 
+
+This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
 * Student Analytics - Teachers would be able to track their students overall attendance pursuant to the entire idea of improving class attendance through integrating their personal educational strategies with the application.
 * Team manager - As required, for teachers to lock in the teams, subsidiary to the roll call feature. Teams of 4 were found to be the majority preference:
 ![image](https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png)
@@ -122,7 +142,9 @@ Due to time constraints recommended by our advisor due to time constraints again
 At this point in time, we also make the decision to pivot from our old choice of framework[Django] to CodeIgniter as it was discovered that rather than have pick a neutral framework in which no team member has any experience, in light of the time constraints, it is better choose a technology that at least one member has familiarity with. 
 
 ## Week 9 - [Designing Alternatives]
-###**_Task Identified: Designing alternatives - 3 medium fidelity prototypes
+###**_Task Identified: Designing alternatives - Plan for 3 medium fidelity prototypes for A/B testing
+The plan was made for 3 medium fidelity prototypes. The prototypes would minimally have the core features such as 
+
 Actions Identified: Design of 3 medium fidelity prototypes
 3 Medium fidelity prototypes were designed. The "game" feature of the roll calls are as shown in the links below: 
 
@@ -147,7 +169,6 @@ Based on the second round of user research and the user responses from the surve
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
 [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses).
 
-
 ## Week 11
 ### Implementation of high-fidelity prototype
 This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12.  
@@ -159,7 +180,7 @@ Based on the survey on
 ### Implementation of high-fidelity prototype 
 
 ## List of Work Throughout Project
-Lastly, to conclude we have included in a list of who did what in the project:
+Lastly, as mentioned at the start, the list generated to conclude who did what in the project:
 
 - Interviews with both teachers and students: Sophia and Sam (Week 6,8)
 - Secondary Research: Sophia, Sam and Branden (Weeks 6-10)
