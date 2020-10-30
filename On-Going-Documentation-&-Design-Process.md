@@ -126,7 +126,7 @@ Tug O' War:
 Three medium fidelity prototypes were created for subsequent user evaluation in Week 10. 
 
 ## Week 10 - Evaluation(A/B Testing and Survey w/ open-ended questionnaire) 2nd Official Standup meeting
-The responses were garnered from students of personal contacts and additionally, from teachers. For teachers, the surveys were posted on the Queensland Primary School teachers facebook group and also of the general QLD teachers facebook group in order to garner responses within a short frame of time:
+The responses were garnered from students of personal contacts and additionally, from teachers. For teachers, the surveys were posted on two facebook groups: (i) Queensland Primary School teachers facebook group and also of the general (ii) QLD teachers facebook group in order to garner responses within a short frame of time:
 
 <img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="300" height="500">
 
