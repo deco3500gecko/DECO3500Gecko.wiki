@@ -146,18 +146,19 @@ Based on the survey on
 
 Lastly, to conclude we have included in a list of who did what in the project:
 
-Interviews with both teachers and students: Sophia and Sam (Week 6,8)
-Secondary Research: Sophia, Sam and Branden (Weeks 6-10)
-Uses Cases: Sophia 
-Scenarios: Sophia
-Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and Tina
-User research: Sophia, Sam, Branden
-Design versions x3: Sophia (volleyball x18 pages), Branden (space x7 pages), Tina (tug of war x2 pages) [Week 9]
-User(A/B) testing: Sam and Sophia [Week 9-10]
-Final design XD prototype: Sophia [Week 9]
-Proof of concept prototype: Sam and Branden
-Poster: Sam, Branden and Sophia [Week 11-12]
-Promotional Material - Website: Sophia [Week 11-12]
-Wiki Documentation: Sophia, Branden and Sam [Weeks 7-12]
+- Interviews with both teachers and students: Sophia and Sam (Week 6,8)
+- Secondary Research: Sophia, Sam and Branden (Weeks 6-10)
+- Uses Personas: Sophia and Branden
+- Scenarios: Sophia
+- Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and Tina
+- User research: Sophia, Sam, Branden
+- Design versions x3: Sophia (volleyball and teacher management x18 pages), Branden (space x7 pages), Tina (tug of war x2 pages) [Week 9]
+- User(A/B) testing: Sam and Sophia [Week 9-10]
+- Final design XD prototype: Sophia [Week 9]
+- Proof of concept prototype: Sam and Branden
+- Poster: Sam, Branden and Sophia [Week 11-12]
+- Promotional Material - Website: Sophia [Week 11-12]
+- Wiki Documentation: Sophia, Branden and Sam [Weeks 7-12]
+
 References:
 [1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
