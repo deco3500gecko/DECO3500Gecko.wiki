@@ -12,7 +12,7 @@ As per task allocations, the list of contributions according to each week is gen
 Team Gecko conducted out first internal Standup meeting at the **start** of Week 6, given the unique nature of the circumstances surrounding this semester, as well as the inherent restrictions in the type of requirements gathering methods at our disposal, the goal was thus to pick  a requirements gathering method(interviews) and conduct it as soon as possible. 
 ### **_Task Identified: Deciding of Inquiry Method_**
 As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage after some debate as we saw that it would be important to gather as much qualitative data starting as early on as possible, as it would be hard to source for participants, even more so that we wanted participants of a particular demographic(primary schools teachers and students(metropolitan and rural). 
-###**_Action Identified: Conduct of Interviews 
+### **_Action Identified: Conduct of Interviews 
 The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the student responses were consistent in their desire of:
 (i) Games(playing with peers); and
 (ii) Interaction with peers(collaboration),
@@ -65,7 +65,7 @@ User personas were also created to help in defining a top-level narrative for ou
 
 <img src="https://user-images.githubusercontent.com/70739980/97557456-c4017f80-1a15-11eb-940c-76d680ea2ca4.png" width="400" height="500">
 
-Scenario's for these users were also created and can be viewed using this [link](https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing.) 
+Scenario's for these users were also created and can be viewed using this [Link](https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing.) 
 
 ### **_Action Identified: Based on analysis, arrive at features_**
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
