@@ -103,10 +103,12 @@ This pertains to the _Freedom of choice_ gamification principle, to an extent le
 ![image](https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png)
 The teachers would be able to edit teams with add/delete privileges with this feature.
 
-## Week 8 - [Designing first medium fidelity prototype]
+## Week 8 - [Designing first medium fidelity prototype] 1st Official Standup meeting (2nd Standup meeting)
 ### **_Task Identified: Consolidate all inquiry results and design prototype_**
 Based on the first round of research and requirements elicited, one version of a medium fidelity prototype was first created. 
 Due to time constraints recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
+
+At this point in time, we also make the decision to pivot from our old choice of framework[Django] to CodeIgniter as it was discovered that rather than have pick a neutral framework in which no team member has any experience, in light of the time constraints, it is better choose a technology that at least one member has familiarity with. 
 
 ## Week 9 - [Designing Alternatives]
 ###**_Task Identified: Designing alternatives - 3 medium fidelity prototypes
@@ -121,11 +123,10 @@ InterNet Ball:
 
 Tug O' War: 
 <img src="https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png" width="500" height="300">
+Three medium fidelity prototypes were created for subsequent user evaluation in Week 10. 
 
-## Week 10
-### Evaluation(A/B Testing and Survey w/ open-ended questionnaire)
-The responses were garnered from students of personal contacts(Whatsapp) and additionally, from teachers. For teachers, the surveys were posted on the Queensland Primary School teachers facebook group in order to garner responses within a short frame of time:
-
+## Week 10 - Evaluation(A/B Testing and Survey w/ open-ended questionnaire) 2nd Official Standup meeting
+The responses were garnered from students of personal contacts and additionally, from teachers. For teachers, the surveys were posted on the Queensland Primary School teachers facebook group and also of the general QLD teachers facebook group in order to garner responses within a short frame of time:
 <img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="300" height="500">
 
 Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were put to A/B testing with open-ended questionnaires asking each user their reasons for every preference they make. E.g For the roll call's game feature concept:
@@ -137,6 +138,7 @@ The changes made to the high fidelity prototype are as indicated by the majority
 
 ## Week 11
 ### Implementation of high-fidelity prototype
+This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12.  
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
 [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
 Based on the survey on 
