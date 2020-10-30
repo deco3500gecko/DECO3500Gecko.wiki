@@ -65,7 +65,7 @@ User personas were also created to help in defining a top-level narrative for ou
 
 <img src="https://user-images.githubusercontent.com/70739980/97557456-c4017f80-1a15-11eb-940c-76d680ea2ca4.png" width="400" height="500">
 
-Scenario's for these users were also created and can be viewed using this link https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing. 
+Scenario's for these users were also created and can be viewed using this [link](https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing.) 
 
 ### **_Action Identified: Based on analysis, arrive at features_**
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
