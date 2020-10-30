@@ -105,8 +105,8 @@ Based on the first round of research and requirements elicited, a medium fidelit
 [Reminder Ask Sophia for Week 8 XD Prototype] 
 Due to time constraints recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
 
-## Week 9
-### Designing alternatives - 3 medium fidelity prototypes
+## Week 9 - [Designing Alternatives]
+###**_Task Identified: Designing alternatives - 3 medium fidelity prototypes
 Actions Identified: Design of 3 medium fidelity prototypes
 
 Space X Marks The Spot: 
@@ -121,16 +121,20 @@ Tug O' War:
 ## Week 10
 ### Evaluation(A/B Testing and Survey w/ open-ended questionnaire)
 Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were put to A/B testing with open-ended questionnaires asking each user their reasons for every preference they make. 
-![image](https://user-images.githubusercontent.com/70739980/97258869-64a84180-1854-11eb-8114-ee87558c89f9.png)
+<img src="https://user-images.githubusercontent.com/70739980/97258869-64a84180-1854-11eb-8114-ee87558c89f9.png" width="500" height="300">
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
-[Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
+[Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses).
+
 
 ##Week 11 
 ###Implementation of high-fidelity prototype
-
+The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
+[Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
+Based on the survey on 
 
 ##Week 12
 ###Implementation of high-fidelity prototype 
+
 
 References:
 [1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
