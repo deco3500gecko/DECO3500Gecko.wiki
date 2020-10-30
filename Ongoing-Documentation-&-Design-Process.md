@@ -123,8 +123,7 @@ The changes made to the high fidelity prototype are as indicated by the majority
 ## Week 11
 ### Implementation of high-fidelity prototype
 This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12.  
-The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
-[Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
+The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:[Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
 Based on the survey on 
 
 ## Week 12
