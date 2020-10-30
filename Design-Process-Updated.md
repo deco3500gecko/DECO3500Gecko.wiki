@@ -136,12 +136,14 @@ The changes made to the high fidelity prototype are as indicated by the majority
 
 
 ##Week 11 
+
 ###Implementation of high-fidelity prototype
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
 [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
 Based on the survey on 
 
 ##Week 12
+
 ###Implementation of high-fidelity prototype 
 
 Lastly, to conclude we have included in a list of who did what in the project:
