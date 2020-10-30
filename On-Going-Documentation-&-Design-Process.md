@@ -3,7 +3,7 @@ Team Gecko follows the Interaction Design Lifecyle[1] method as a guide througho
 
 <img src="https://user-images.githubusercontent.com/70739980/97540573-cad0c800-19fe-11eb-8fdc-6ef9ff3d21c5.png" width="500" height="200">
 
-The first step of the Interaction Design Lifecycle completed was to identify needs/establish requirements of the application for the targeted demographic and stakeholders of the product. This step involved a few different sections. Initially we used Notion, an all in 1 application which provides management components such as roadmaps, kanban boards, wikis, meeting notes, calendars and reminders to get this process started. After a few discussions, it was decided that we would need "Must Have" and "Nice to Have" features which would ultimately makeup our roadmap to a MVP. 
+ few discussions, it was decided that we would need "Must Have" and "Nice to Have" features which would ultimately makeup our roadmap to a MVP. 
 
 ### Requirements
 
@@ -60,11 +60,13 @@ https://1drv.ms/x/s!Aog3k5tZJN2iiDUn4hEszcDycT4b?e=zT2Twa
 From the user testing, results were analysed and evaluated to understand our nexts steps of the Interaction Design Lifecycle. It was decided that one more final design prototype would be needed before moving on to development. This would ultimately allow for all the design elements and evaluations of the 3 previous prototypes and user testing to be placed in one final refined design. Thus, the Interaction Design Lifecycle was completed for a second time. Evaluations from the previous cycle meant there were some more needs and requirements further established which lead to the redesign. Then an interactive version using XD was built. This was then sent to evaluation -> and then development for the final product. The final interaction design can be viewed using this link: https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen. 
 
 # **Design Process**
-Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. 
+Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. In addition to the design process, the heuristic used for managing meeting outcomes can be summarised in two parts :**_(i) Task Identified_** and **_(ii) Action Identified_**. 
+The list of contributions according to each week is generated at the bottom of this document as due to the challenges(very real) surrounding the cycle(semester) duration, although task allocation was carried out, the contributions could in reality have been made by different people to the allocations and thus, the actual attribution of work was carried out every fortnightly. 
 
-## Week 6 [Concept Proposal & Establishing Requirements - Contextual Inquiry(Interviews)]
-### **_Task Identified: Conduct of further interviews_**
-As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage.
+## Week 6 [Concept Proposal & Establishing Requirements - Contextual Inquiry(Interviews)] _Internal Standup 1_
+Team Gecko conducted out first internal Standup meeting at the **start** of Week 6, given the unique nature of the circumstances surrounding this semester, as well as the inherent restrictions in the type of requirements gathering methods at our disposal, the goal was thus to pick  a requirements gathering method(interviews) and conduct it as soon as possible. 
+### **_Task Identified: Deciding of Inquiry Method_**
+As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage after some debate as we saw that it would be important to gather as much qualitative data starting as early on as possible, as it would be hard to source for participants, even more so that we wanted participants of a particular demographic(primary schools teachers and students(metropolitan and rural). 
 ###**_Action Identified: Conduct of Interviews 
 The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the student responses were consistent in their desire of:
 (i) Games(playing with peers); and
@@ -72,21 +74,30 @@ The preliminary interviews conducted in the lead up to our concept proposal help
 This is seen from excerpts from our conducted interviews. 
 Example:
 <img src="https://user-images.githubusercontent.com/70739980/97396169-7f94b780-1921-11eb-9cbb-3091aac4e6df.png" width="500" height="300">
+
 *Identifying information were all anonymised as stated in the heading:
 Full excerpts from the interview process can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
 
 Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
+
 ### **_Action Identified: Early Determination of Platform(reasons)_**
-The ubiquity of computers in schools, even in rural schools meant that at minimum, classes would have access to one desktop accessible by a teacher, if not smartphones. The design of the application would be such that the teacher would be the primary user, with the core features being interactive with the students, taking into account that not all schools may have the benefit of access to a large number of computers for multiple classes at once. Hence, due to the tight time constraints acknowledged of the development cycle within the semester, it was deemed early on that a web application would be an extremely likely candidate in ANY case. 
+In summary, we observed that the ubiquity of computers in schools, even in rural schools, meant that at minimum, classes would have access to one desktop accessible by a teacher, if not smartphones. Thus, the design of the application would be such that the teacher would be the primary user, with the core features being interactive with the students, taking into account that not all schools may have the benefit of access to a large number of computers for multiple classes at once. Hence, due to the tight time constraints acknowledged of the development cycle within the semester, it was deemed early on that a web application would be an extremely likely candidate in ANY case. 
+
 Based on our early assessment of the technological stack, we set aside time for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise. Seeing divergence of web development skillsets, it was initially agreed upon on a neutral web framework and time was set aside for learning.
+
 Having explained the reasons for being able to decide on our application platform early on, we first committed and pushed a Django boilerplate to the Git at the end of week 5(Towards start of Week 6): 
 
 <img src="https://user-images.githubusercontent.com/70739980/97250974-02dedc00-1842-11eb-8516-c8fa40c0493f.png" width="500" height="300"> 
 
-**Commit logs of this push with all the Django files were LOST unfortunately, due to a merge conflict that happened and with some problems discovered in a subsequent push of code, one of the members fixed it with some troubleshooting online but did not realise the fix would wipe the logs  and overwrite all commit messages.**
+**Commit logs of this push with all the Django files were LOST unfortunately, due to a merge conflict that happened and with some problems discovered in a subsequent push of code, one of the members fixed it with some troubleshooting but did not realise the fix would wipe the logs and overwrite all commit messages. **
 
-## Week 7[Establishing Requirements - Analysis of Contextual Inquiry]
+## Week 7[Establishing Requirements - Contextual Inquiry, Analysis of Contextual Inquiry]
 ### Continuation of User Research from Week 6
+### **_Task Identified: Choose an analytical framework to analyse interview data_**
+Applying some heuristics of the Activity Theory[2] to our data(both interview responses and survey data), we were able to analyse the contextual inquiry guided by the classical "individual" model, studying the motives that elicit student attendance for behaviour from both the results of our interview and an additional survey conducted. This heuristic is aptly illustrated below : 
+
+<img src="https://user-images.githubusercontent.com/70739980/97757456-bc39fc00-1b37-11eb-8a2c-f14df85b4acd.png" width="500" height="300">
+
 Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram we conceptualised:
 <img src="https://user-images.githubusercontent.com/70739980/97398223-c684ac00-1925-11eb-9469-b60f30004e88.png" width="500" height="300">
 Based on this analysis, and further supported by results from our survey: 
@@ -94,7 +105,7 @@ Based on this analysis, and further supported by results from our survey:
 [Survey Round 1](https://drive.google.com/drive/folders/1U8KfNxG54mnXXaKgBXoUf4UmtPSaBnUB)
 
 We were able to guide our prototype design with the following features(primary "MUST HAVE" features prefixed by *):
-* *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles of game design.[Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61.](https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
+* *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
 * *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. The survey results indicated an overwhelming preference for rewards that pertained to them getting more time to spend with each other, for instance, class excursions, end of term parties etc.:
 ![](https://imgur.com/8tQNkay)  
 This pertains to the _Freedom of choice_ gamification principle, to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
@@ -152,7 +163,7 @@ Lastly, to conclude we have included in a list of who did what in the project:
 
 - Interviews with both teachers and students: Sophia and Sam (Week 6,8)
 - Secondary Research: Sophia, Sam and Branden (Weeks 6-10)
-- Uses Personas: Sophia and Branden
+- User Personas: Sophia and Branden
 - Scenarios: Sophia
 - Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and Tina
 - User research: Sophia, Sam, Branden
@@ -166,3 +177,5 @@ Lastly, to conclude we have included in a list of who did what in the project:
 
 References:
 [1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
+[2] - (2012) HCI Theory: Classical, Modern, and Contemporary, Yvonne Rogers
+[3]- Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61. Available from: https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
