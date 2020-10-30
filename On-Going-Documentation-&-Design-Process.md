@@ -74,7 +74,9 @@ We were able to guide our prototype design with the following features(primary "
 This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
 * Student Analytics - Teachers would be able to track their students overall attendance pursuant to the entire idea of improving class attendance through integrating their personal educational strategies with the application.
 * Team manager - As required, for teachers to lock in the teams, subsidiary to the roll call feature. Teams of 4 were found to be the majority preference:
-![image](https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png)
+
+<img src="https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png" width="400" height="500">
+
 The teachers would be able to edit teams with add/delete privileges with this feature.
 
 ## Week 8 - [Designing first medium fidelity prototype] 1st Official Standup meeting (2nd Standup meeting)
