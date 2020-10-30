@@ -114,7 +114,7 @@ The survey results in particular indicated an overwhelming preference for reward
 <img src="https://user-images.githubusercontent.com/70739980/97398223-c684ac00-1925-11eb-9469-b60f30004e88.png" width="500" height="300">
 ![](https://imgur.com/8tQNkay)  
 
-### **_Action Identified: Conduct of User Survey_**
+### **_Action Identified: Conduct of User Survey and Construct of User Personas_**
 
 User personas were also created to help in defining a top-level narrative for our requirements, and also to support the analysis results of our data:
 
@@ -124,10 +124,10 @@ User personas were also created to help in defining a top-level narrative for ou
 
 Scenario's for these users were also created and can be viewed using this link https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing. 
 
+### **_Action Identified: Based on analysis, arrive at features_**
 We were able to guide our prototype design with the following features(primary "MUST HAVE" features prefixed by *):
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
 * *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. 
-
 This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
 * Student Analytics - Teachers would be able to track their students overall attendance pursuant to the entire idea of improving class attendance through integrating their personal educational strategies with the application.
 * Team manager - As required, for teachers to lock in the teams, subsidiary to the roll call feature. Teams of 4 were found to be the majority preference:
