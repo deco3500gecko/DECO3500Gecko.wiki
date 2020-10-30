@@ -75,7 +75,7 @@ This pertains to the _Freedom of choice_ gamification principle[3], to an extent
 * Student Analytics - Teachers would be able to track their students overall attendance pursuant to the entire idea of improving class attendance through integrating their personal educational strategies with the application.
 * Team manager - As required, for teachers to lock in the teams, subsidiary to the roll call feature. Teams of 4 were found to be the majority preference:
 
-<img src="https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png" width="300" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png" width="500" height="300">
 
 The teachers would be able to edit teams with add/delete privileges with this feature.
 
