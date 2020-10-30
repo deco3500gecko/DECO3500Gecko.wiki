@@ -144,6 +144,7 @@ Based on the survey on
 ## Week 12
 ### Implementation of high-fidelity prototype 
 
+## List of Work Throughout Project
 Lastly, to conclude we have included in a list of who did what in the project:
 
 - Interviews with both teachers and students: Sophia and Sam (Week 6,8)
