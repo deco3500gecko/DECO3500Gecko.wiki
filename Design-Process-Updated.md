@@ -100,7 +100,7 @@ This pertains to the _Freedom of choice_ gamification principle, to an extent le
 The teachers would be able to edit teams with add/delete privileges with this feature.
 
 ## Week 8 - [Designing first medium fidelity prototype]
-###**_Task Identified: Consolidate all 
+###**_Task Identified: Consolidate all inquiry results and design prototype_**
 Based on the first round of research and requirements elicited, a medium fidelity prototype was created and first created.
 [Reminder Ask Sophia for Week 8 XD Prototype] 
 Due to time constraints recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
