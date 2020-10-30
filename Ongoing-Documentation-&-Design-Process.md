@@ -2,10 +2,10 @@
 Team Gecko follows the Interaction Design Lifecyle[1] method as a guide throughout the project to complete the design of Class Buddy:
 
 <img src="https://user-images.githubusercontent.com/70739980/97540573-cad0c800-19fe-11eb-8fdc-6ef9ff3d21c5.png" width="500" height="200">
-
+All the design work completed towards the application was carried out on a week to week basis from the beginning of September to mid October 2020. Essentially the team worked in fortnight sprints where the first sprint ran from 1st September - 15th September, second sprint: 16th September - 30th October and the last sprint was completed in one week from the 1st October to 8th October.
 # **Design Process**
-Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein. In addition to the design process, the heuristic used for managing meeting outcomes can be summarised in two parts :**_(i) Task Identified_** and **_(ii) Action Identified_**. 
-The list of contributions according to each week is generated at the bottom of this document as due to the challenges(very real) surrounding the cycle(semester) duration, although task allocation was carried out, the contributions could in reality have been made by different people to the allocations and thus, the actual attribution of work was carried out every fortnightly. 
+Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein and is detailed below from Week 6 - 12. In addition to the design process, the heuristic used for managing meeting outcomes and work documentations can be summarised in two parts :**_(i) Task Identified_** and **_(ii) Action Identified_**. 
+As per task allocations, the list of contributions according to each week is generated at the bottom of this document. Due to the very real challenges surrounding the cycle(semester) duration, although task allocation was carried out, the contributions could in reality have been made by different people to the allocations due to circumstances   and thus, the actual attribution of work done was carried out every fortnightly instead of weekly to ensure accuracy. 
 
 ## Week 6 [Concept Proposal & Establishing Requirements - Contextual Inquiry(Interviews)] _Internal Standup 1_
 Team Gecko conducted out first internal Standup meeting at the **start** of Week 6, given the unique nature of the circumstances surrounding this semester, as well as the inherent restrictions in the type of requirements gathering methods at our disposal, the goal was thus to pick  a requirements gathering method(interviews) and conduct it as soon as possible. 
@@ -41,7 +41,6 @@ Having explained the reasons for being able to decide on our application platfor
 Applying some heuristics of the Activity Theory[2] to our data(both interview responses and survey data), we were able to analyse the contextual inquiry guided by the classical "individual" model, studying the motives that elicit student attendance for behaviour from both the results of our interview and an additional survey conducted. This heuristic is aptly illustrated below : 
 
 <img src="https://user-images.githubusercontent.com/70739980/97757456-bc39fc00-1b37-11eb-8a2c-f14df85b4acd.png" width="500" height="300">
-
 
 ### **_Task Identified: Analyse data according to chosen framework(Activity Theory)_**
 Based on the analysis of our contextual inquiry, in that a large motivation for attending school for students included interaction with friends, we thus arrived at a simple axiom in that _"Attendance, just like absenteeism, is contagious"_. Thus, one key principle of our design considerations included letting the students have a stake in their peers' attendance which in turn, motivates their own attendance to school. This is relationship is better illustrated by the following diagram we conceptualised:
@@ -89,10 +88,10 @@ Due to time constraints recommended by our advisor due to time constraints again
 At this point in time, we also make the decision to pivot from our old choice of framework[Django] to CodeIgniter as it was discovered that rather than have pick a neutral framework in which no team member has any experience, in light of the time constraints, it is better choose a technology that at least one member has familiarity with. 
 
 ## Week 9 - [Designing Alternatives]
-###**_Task Identified: Designing alternatives - Plan for 3 medium fidelity prototypes for A/B testing
+###**_Task Identified: Designing alternatives - Plan for 3 medium fidelity prototypes for A/B testing_**
 The plan was made for 3 medium fidelity prototypes. The prototypes would minimally have the core features such as 
 
-Actions Identified: Design of 3 medium fidelity prototypes
+###**_Action Identified: Design of 3 medium fidelity prototypes_**
 3 Medium fidelity prototypes were designed. The "game" feature of the roll calls are as shown in the links below: 
 
 InterNet Ball: [ Proto_1 InterNet ball](https://xd.adobe.com/view/ec46db1d-7b64-407e-b1a0-8417727c13cc-b915/)
@@ -110,6 +109,7 @@ Tug O' War: [ Proto_3 Tug O' War ](https://xd.adobe.com/view/f314986a-96af-40f2-
 Three medium fidelity prototypes were created for subsequent user evaluation in Week 10. 
 
 ## Week 10 - Evaluation(A/B Testing survey w/ open-ended questionnaire) 2nd Official Standup meeting
+
 The responses were garnered from students of personal contacts and additionally, from teachers. For teachers, the surveys were posted on two facebook groups: **(i) Queensland Primary School teachers Facebook group and also of the general** and **(ii) QLD teachers Facebook group in order to garner responses within a short frame of time**:
 
 <img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="300" height="500">
@@ -133,12 +133,12 @@ Based on the survey on
 ## List of Work Throughout Project
 Lastly, as mentioned at the start, the list generated to conclude who did what in the project:
 
-- Interviews with both teachers and students: Sophia and Sam (Week 6,8)
-- Secondary Research: Sophia, Sam and Branden (Weeks 6-10)
-- User Personas: Sophia and Branden
-- Scenarios: Sophia
-- Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and Tina
-- User research: Sophia, Sam, Branden
+- Interviews with both teachers and students: Sophia and Sam [Week 6,8]
+- Secondary Research: Sophia, Sam and Branden [Weeks 6-10]
+- User Personas: Sophia and Branden [Week 7, refined a little in Week 12 for presentation]
+- Scenarios: Sophia [Week 7, 12]
+- Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and Tina [Ongoing]
+- User research: Sophia, Sam, Branden [Week 6-10]
 - Design versions x3: Sophia (volleyball and teacher management x18 pages), Branden (space x7 pages), Tina (tug of war x2 pages) [Week 9]
 - User(A/B) testing: Sam and Sophia [Week 9-10]
 - Final design XD prototype: Sophia [Week 9]
