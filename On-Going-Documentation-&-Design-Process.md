@@ -81,7 +81,9 @@ The teachers would be able to edit teams with add/delete privileges with this fe
 
 ## Week 8 - [Designing first medium fidelity prototype] 1st Official Standup meeting (2nd Standup meeting)
 ### **_Task Identified: Consolidate all inquiry results and design prototype_**
-Based on the first round of research and requirements elicited, one version of a medium fidelity prototype was first created. 
+Based on the first round of research and requirements elicited, one version of a medium fidelity prototype was first created: 
+[Proto_1](https://xd.adobe.com/view/ec46db1d-7b64-407e-b1a0-8417727c13cc-b915/)
+
 Due to time constraints recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
 
 At this point in time, we also make the decision to pivot from our old choice of framework[Django] to CodeIgniter as it was discovered that rather than have pick a neutral framework in which no team member has any experience, in light of the time constraints, it is better choose a technology that at least one member has familiarity with. 
@@ -93,17 +95,18 @@ The plan was made for 3 medium fidelity prototypes. The prototypes would minimal
 Actions Identified: Design of 3 medium fidelity prototypes
 3 Medium fidelity prototypes were designed. The "game" feature of the roll calls are as shown in the links below: 
 
-Space X Marks The Spot: 
-<img src="https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png" width="500" height="300">
-
-InterNet Ball: 
+InterNet Ball: [ Proto_1 InterNet ball](https://xd.adobe.com/view/ec46db1d-7b64-407e-b1a0-8417727c13cc-b915/)
 <img src="https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png" width="500" height="300">
 
-Tug O' War: 
+Space X Marks The Spot: [ Proto_2 Space X](https://xd.adobe.com/view/fc2ef3e0-b60a-495c-aa09-afdd663f8142-a97d/)
+<img src="https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png" width="500" height="300">
+
+Tug O' War: [ Proto_3 Tug O' War ](https://xd.adobe.com/view/f314986a-96af-40f2-8313-f30e153809a7-a647/)
 <img src="https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png" width="500" height="300">
+
 Three medium fidelity prototypes were created for subsequent user evaluation in Week 10. 
 
-## Week 10 - Evaluation(A/B Testing and Survey w/ open-ended questionnaire) 2nd Official Standup meeting
+## Week 10 - Evaluation(A/B Testing survey w/ open-ended questionnaire) 2nd Official Standup meeting
 The responses were garnered from students of personal contacts and additionally, from teachers. For teachers, the surveys were posted on two facebook groups: **(i) Queensland Primary School teachers Facebook group and also of the general** and **(ii) QLD teachers Facebook group in order to garner responses within a short frame of time**:
 
 <img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="300" height="500">
