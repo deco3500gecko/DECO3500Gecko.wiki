@@ -3,38 +3,36 @@ Team Gecko follows the Interaction Design Lifecyle[1] method as a guide througho
 
 <img src="https://user-images.githubusercontent.com/70739980/97540573-cad0c800-19fe-11eb-8fdc-6ef9ff3d21c5.png" width="500" height="200">
 
-All the design work completed towards the application was carried out on a week to week basis from the beginning of September to mid October 2020. Essentially the team worked in fortnight sprints where the first sprint ran from 1st September - 15th September, second sprint: 16th September - 30th October and the last sprint was completed in one week from the 1st October to 8th October.
 # **Design Process**
-Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work, given that we worked according to the iterations processes therein and is detailed below from Week 6 - 12. In addition to the design process, the heuristic used for managing meeting outcomes and work documentations can be summarised in two parts :**_(i) Task Identified_** and **_(ii) Action Identified_**. 
-As per task allocations, the list of contributions according to each week is generated at the bottom of this document. Due to the very real challenges surrounding the cycle(semester) duration, although task allocation was carried out, the contributions could in reality have been made by different people to the allocations due to circumstances   and thus, the actual attribution of work done was carried out every fortnightly instead of weekly to ensure accuracy. 
+Our chosen design process, the Interaction Design Lifecycle was used as a guide in our ongoing documentation of work(Week 6-12). In addition to the design process, the heuristic used for managing meeting outcomes and work documentations is summarised in two parts :**_(i) Task Identified_** & **_(ii) Action Identified_**. 
+On task allocations, the list of contributions according to each week is generated at the bottom of this document. Due to the very real challenges surrounding the cycle(semester) duration, although task allocation was carried out, the contributions could in reality have been made by different people and thus, actual attribution of work updates fortnightly instead of weekly to ensure accuracy. 
 
 ## Week 6 [Concept Proposal & Establishing Requirements - Contextual Inquiry(Interviews)] _Internal Standup 1_
-Team Gecko conducted out first internal Standup meeting at the **start** of Week 6, given the unique nature of the circumstances surrounding this semester, as well as the inherent restrictions in the type of requirements gathering methods at our disposal, the goal was thus to pick  a requirements gathering method(interviews) and conduct it as soon as possible. 
+Team Gecko's first Standup meeting(Internal) at the **start** of Week 6, given the unique nature of the circumstances surrounding this semester, recognising inherent restrictions in the type of requirements gathering methods at our disposal, the goal was thus to pick a requirements gathering method(interviews) conducted as soon as possible. 
 ### **_Task Identified: Deciding of Inquiry Method_**
-As part of the Establishing Requirements cycle, we chose interviews to be the primary method of contextual inquiry at this stage after some debate as we saw that it would be important to gather as much qualitative data starting as early on as possible, as it would be hard to source for participants, even more so that we wanted participants of a particular demographic(primary schools teachers and students(metropolitan and rural). 
+In Establishing Requirements, we chose interviews to be the primary method of contextual inquiry at this stage after some debate having reasoned that it is essential to gather as much qualitative data as early as possible, foreseeing difficulty in sourcing for our target respondent demographic due current circumstances surrounding.
 ### **_Action Identified: Conduct of Interviews_** 
-The preliminary interviews conducted in the lead up to our concept proposal helped further define the scope of the project. Our primary users are identified specifically to be teachers instead of students. The target audience of our interviews included a majority of students along with some teachers that we were able find through mature peer and familial contacts. A few key points from the interviews were that the student responses were consistent in their desire of:
-(i) Games(playing with peers); and
-(ii) Interaction with peers(collaboration),
-This is seen from excerpts from our conducted interviews. 
-Example:
+Preliminary interviews conducted in the lead up to our concept proposal further defined the scope of the project. Our primary & secondary users are identified as teachers and students respectively. The target audience of our interviews included students along with some teachers that we were able find through peer and familial contacts. One key response from the interviews agreed that students were consistent in their desire of:
+(i) Playing with peers,
+(ii) Interaction with peers(collaboration) 
+Excerpt:
 <img src="https://user-images.githubusercontent.com/70739980/97396169-7f94b780-1921-11eb-9cbb-3091aac4e6df.png" width="500" height="300">
 
 *Identifying information were all anonymised as stated in the heading:
 Full excerpts from the interview process can be viewed here: [Interview Excerpt](https://docs.google.com/document/d/1OKdsL4GV7sIb3YrWWKK4-1oArHN3DrLFfAMVbWSOx5k/edit?usp=sharing)
 
-Students cited these as the classroom environment as the key motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it later further agreed that a web application would be ideal given the current pandemic circumstances. 
+Students cited these as a large motivation for attending classes. Having discussed the benefits of the applications of technology to the problem space in our concept proposal, including with responses from stakeholders(teachers), it was further agreed that a web application would be ideal given the current pandemic circumstances. 
 
 ### **_Action Identified: Early Determination of Platform(reasons)_**
-In summary, we observed that the ubiquity of computers in schools, even in rural schools, meant that at minimum, classes would have access to one desktop accessible by a teacher, if not smartphones. Thus, the design of the application would be such that the teacher would be the primary user, with the core features being interactive with the students, taking into account that not all schools may have the benefit of access to a large number of computers for multiple classes at once. Hence, due to the tight time constraints acknowledged of the development cycle within the semester, it was deemed early on that a web application would be an extremely likely candidate in ANY case. 
+In summary, we noted that the ubiquity of computers in schools, even in rural schools, meant that minimally, classes would have access to one desktop accessible by a teacher, if not smartphones. Thus, the design of the application would be such that the teacher would be the primary user, with the core features interactive with the students, noting that not all schools may have the benefit of access to a large number of computers for students in a class. Thus, due to the tight time constraints acknowledged of the development cycle, it was determined early on that a web application would be a likely candidate in ANY case. 
 
-Based on our early assessment of the technological stack, we set aside time for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise. Seeing divergence of web development skillsets, it was initially agreed upon on a neutral web framework and time was set aside for learning.
+From early assessment of the technological stack, we discovered a divergence of web development skillsets, thus time was set aside for learning of a possible web application framework and to identify any non-convergence of our team knowledge and expertise.
 
-Having explained the reasons for being able to decide on our application platform early on, we first committed and pushed a Django boilerplate to the Git at the end of week 5(Towards start of Week 6): 
+We first committed and pushed a Django boilerplate to the Git at the end of week 5(Towards start of Week 6): 
 
 <img src="https://user-images.githubusercontent.com/70739980/97250974-02dedc00-1842-11eb-8516-c8fa40c0493f.png" width="500" height="300"> 
 
-**Commit logs of this push with all the Django files were LOST unfortunately, due to a merge conflict that happened and with some problems discovered in a subsequent push of code, one of the members fixed it with some troubleshooting but did not realise the fix would wipe the logs and overwrite all commit messages. **
+**Commit logs of this push were LOST unfortunately. Due to a merge conflict that happened and with some problems discovered in a subsequent push of code, a fix was applied but would wipe the logs and subsequently cause all commit messages to be overwritten every push**
 
 ## Week 7[Establishing Requirements - Contextual Inquiry, Analysis of Contextual Inquiry]
 ### Continuation of User Research from Week 6
