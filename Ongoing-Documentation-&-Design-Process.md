@@ -150,10 +150,6 @@ The backend functionality for our database was also fixed and implemented for th
 
 ## List of Work Throughout Project
 Lastly, for reasons aforementioned, the list generated(fortnightly) to conclude who did what in the project:
-<img src="https://user-images.githubusercontent.com/70739980/97769991-4f8c2500-1b6a-11eb-9254-2a58a1f3ec60.png" width="500" height="500">
+<img src="https://user-images.githubusercontent.com/70739980/97769991-4f8c2500-1b6a-11eb-9254-2a58a1f3ec60.png" width="600" height="500">
 
-
-References:
-[1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
-[2] - (2012) HCI Theory: Classical, Modern, and Contemporary, Yvonne Rogers
-[3]- Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61. https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
+<img src="https://user-images.githubusercontent.com/70739980/97770054-07b9cd80-1b6b-11eb-918b-9a0836c22ec8.png" width="400" height="400">
