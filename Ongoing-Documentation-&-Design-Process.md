@@ -152,4 +152,4 @@ The backend functionality for our database was also fixed and implemented for th
 Lastly, for reasons aforementioned, the list generated(fortnightly) to conclude who did what in the project:
 <img src="https://user-images.githubusercontent.com/70739980/97769991-4f8c2500-1b6a-11eb-9254-2a58a1f3ec60.png" width="600" height="500">
 
-<img src="https://user-images.githubusercontent.com/70739980/97770054-07b9cd80-1b6b-11eb-918b-9a0836c22ec8.png" width="400" height="400">
+<img src="https://user-images.githubusercontent.com/70739980/97770054-07b9cd80-1b6b-11eb-918b-9a0836c22ec8.png" width="600" height="400">
