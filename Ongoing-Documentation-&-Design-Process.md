@@ -74,8 +74,8 @@ User personas were also created to help in defining a top-level narrative for ou
 Scenario's for these users were also created and can be viewed using this [Link](https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing.) 
 
 ### **_Action Identified: Based on analysis, arrive at features_**
-* *Roll Call Feature - Gamification elements such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be denoted/illustrated with visual appeal in line with principles[3] of game design.
-* *Rewards System - The rewards system was outlined such that students would be able to, with the points earned, collectively cash them in for chosen rewards. Further confirmed by survey feedback.
+* Roll Call Feature - Gamification elements such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be denoted/illustrated with visual appeal in line with principles[3] of game design.
+* Rewards System - The rewards system was outlined such that students would be able to, with the points earned, collectively cash them in for chosen rewards. Further confirmed by survey feedback.
 This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have pick of their desired rewards. However, teachers may also add rewards if deemed fitting of their strategy. 
 * Class Manager - Ability to track class attendance
 * Team manager - Ability to edit teams of **_4_** and track attendance. 
