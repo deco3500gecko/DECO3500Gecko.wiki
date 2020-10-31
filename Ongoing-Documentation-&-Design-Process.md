@@ -99,15 +99,15 @@ The plan was made for 3 prototypes with the previously arrived features.
 
 InterNet Ball: [ Proto_1 InterNet ball](https://xd.adobe.com/view/ec46db1d-7b64-407e-b1a0-8417727c13cc-b915/)
 
-<img src="https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97257968-4b9e9100-1852-11eb-84c7-27073cd4ea3c.png" width="600" height="400">
 
 Space X Marks The Spot: [ Proto_2 Space X](https://xd.adobe.com/view/fc2ef3e0-b60a-495c-aa09-afdd663f8142-a97d/)
 
-<img src="https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97257922-37f32a80-1852-11eb-93c4-c837e9b9abd7.png" width="600" height="400">
 
 Tug O' War: [ Proto_3 Tug O' War ](https://xd.adobe.com/view/f314986a-96af-40f2-8313-f30e153809a7-a647/)
 
-<img src="https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png" width="600" height="400">
 
 ## Week 10 - Evaluation(A/B Testing survey w/ open-ended questionnaire) 2nd Official Standup meeting
 
