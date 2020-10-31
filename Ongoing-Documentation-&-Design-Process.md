@@ -158,7 +158,7 @@ The backend functionality for our database was also fixed and implemented for th
 
 ## List of Work Throughout Project
 Lastly, for reasons aforementioned, the list generated(fortnightly) to conclude who did what in the project:
-<img src="https://user-images.githubusercontent.com/70739980/97769991-4f8c2500-1b6a-11eb-9254-2a58a1f3ec60.png" width="600" height="500">
+<img src="https://user-images.githubusercontent.com/70739980/97769991-4f8c2500-1b6a-11eb-9254-2a58a1f3ec60.png" width="670" height="500">
 
 References:
 
