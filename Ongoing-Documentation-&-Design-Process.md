@@ -133,16 +133,17 @@ One prototype was designed to be implemented as a high fidelity prototype in Wee
 ## Week 11
 ### Implementation of high-fidelity prototype
 This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12. This modification proved to be a useful tool to get rapid feedback on guidelines to ancillary things like the user interface. Now having the full picture, we were able to devote the week to implementation. This included setting up the HTML pages with CSS styling concurrently with backend functionality:
-Login - https://github.com/deco3500gecko/DECO3500Gecko/tree/master/project/application/views
+[View](https://github.com/deco3500gecko/DECO3500Gecko/tree/master/project/application/views)
  
-
 ## Week 12
 ### Implementation of high-fidelity prototype 
-Implementation was carried out for the rest of the features:
+Implementation was carried out for the rest of the features that included the completion of backend functionality and a dynamic site feature on the dashboard to reflect the roll-call's spaceship race concept:
+
+
 
 
 ## List of Work Throughout Project
-Lastly, as mentioned at the start, the list generated to conclude who did what in the project:
+Lastly, as mentioned at the start of this document, the list generated(fortnightly) to conclude who did what in the project, for ease of work attribution due to reasons aforementioned:
 
 - Interviews with both teachers and students: Sophia and Sam [Week 6,8]
 - Secondary Research: Sophia, Sam and Branden [Weeks 6-10]
