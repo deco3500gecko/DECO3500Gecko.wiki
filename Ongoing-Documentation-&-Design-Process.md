@@ -67,14 +67,12 @@ Scenario's for these users were also created and can be viewed using this [Link]
 
 ### **_Action Identified: Based on analysis, arrive at features_**
 * *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
-* *Rewards System - The rewards system was outlined such that students would be able to, with the points earned from their respective teams, cash them in for rewards of their choice. At this stage from the survey, the responses again further confirmed our analysis. 
-This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have a wide pick of their desired scope of rewards. However, teachers may also add their own rewards based on student feedback if they so deemed fitting of their strategy. 
-* Student Analytics - Teachers would be able to track their students overall attendance pursuant to the entire idea of improving class attendance through integrating their personal educational strategies with the application.
-* Team manager - As required, for teachers to lock in the teams, subsidiary to the roll call feature. Teams of 4 were found to be the majority preference:
+* *Rewards System - The rewards system was outlined such that students would be able to, with the points earned, collectively cash them in for chosen rewards. Further confirmed by survey feedback.
+This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have pick of their desired rewards. However, teachers may also add rewards if deemed fitting of their strategy. 
+* Class Manager - Ability to track their class attendance pursuant to the idea of improving class attendance through integrating their personal educational strategies.
+* Team manager - As required, for teachers to edit teams of **_4_** and track attendance subsidiary to the roll call feature. 
 
 <img src="https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png" width="500" height="300">
-
-The teachers would be able to edit teams with add/delete privileges with this feature.
 
 ## Week 8 - [Designing first medium fidelity prototype] 1st Official Standup meeting (2nd Standup meeting)
 ### **_Task Identified: Consolidate all inquiry results and design prototype_**
