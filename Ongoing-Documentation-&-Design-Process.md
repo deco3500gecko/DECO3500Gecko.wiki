@@ -124,12 +124,14 @@ The changes made to the high fidelity prototype are as indicated by the majority
 
 ## Week 11
 ### Implementation of high-fidelity prototype
-This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12.  
-The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here:
-Based on the survey on 
+This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12. This modification proved to be a useful tool to get rapid feedback on guidelines to ancillary things like the user interface. Now having the full picture, we were able to devote the week to implementation. This included setting up the HTML pages with CSS styling concurrently with backend functionality:
+Login - https://github.com/deco3500gecko/DECO3500Gecko/tree/master/project/application/views
+ 
 
 ## Week 12
 ### Implementation of high-fidelity prototype 
+Implementation was carried out for the rest of the features:
+
 
 ## List of Work Throughout Project
 Lastly, as mentioned at the start, the list generated to conclude who did what in the project:
