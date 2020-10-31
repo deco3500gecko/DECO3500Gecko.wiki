@@ -37,7 +37,7 @@ We first committed and pushed a Django boilerplate to the Git at the end of week
 ## Week 7[Establishing Requirements - Contextual Inquiry, Analysis of Contextual Inquiry]
 ### Continuation of User Research from Week 6
 ### **_Task Identified: Choose an analytical framework to analyse interview data_**
-Applying some heuristics of the Activity Theory[2] to our data(both interview responses and survey data), we were able to analyse the contextual inquiry guided by the classical "individual" model, studying the motives that elicit student attendance for behaviour from both the results of our interview and an additional survey conducted. This heuristic is aptly illustrated below : 
+Applying the **Activity Theory[2]** to our data(both interview responses and survey data), we were able to analyse the contextual inquiry guided by the classical "individual" model, studying the motives that elicit student attendance for behaviour from both the results of our interview and survey. This heuristic is aptly illustrated below : 
 
 <img src="https://user-images.githubusercontent.com/70739980/97757456-bc39fc00-1b37-11eb-8a2c-f14df85b4acd.png" width="500" height="300">
 
@@ -69,8 +69,8 @@ Scenario's for these users were also created and can be viewed using this [Link]
 * *Roll Call Feature - Gamification elements such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be denoted/illustrated with visual appeal in line with principles[3] of game design.
 * *Rewards System - The rewards system was outlined such that students would be able to, with the points earned, collectively cash them in for chosen rewards. Further confirmed by survey feedback.
 This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have pick of their desired rewards. However, teachers may also add rewards if deemed fitting of their strategy. 
-* Class Manager - Ability to track their class attendance pursuant to the idea of improving class attendance through integrating their personal educational strategies.
-* Team manager - As required, for teachers to edit teams of **_4_** and track attendance subsidiary to the roll call feature. 
+* Class Manager - Ability to track class attendance
+* Team manager - Ability to edit teams of **_4_** and track attendance. 
 
 <img src="https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png" width="500" height="300">
 
