@@ -149,21 +149,11 @@ Implementation was carried out for the rest of the features that included the co
 The backend functionality for our database was also fixed and implemented for the first demonstration. Barring time constraints, future directions would included one extra evaluation of this high-fidelity prototype testing it in a small classroom environment for improved attendance, as per our solution to the problem statement.
 
 ## List of Work Throughout Project
-Lastly, as mentioned at the start of this document, the list generated(fortnightly) to conclude who did what in the project, for ease of work attribution due to reasons aforementioned:
+Lastly, for reasons aforementioned, the list generated(fortnightly) to conclude who did what in the project: 
 
-- Interviews w/ teachers/students: Sophia and Sam [Week 6,7]
-- Secondary Research: Sophia, Sam and Branden [Weeks 6-10]
-- User Personas: Sophia and Branden [Week 7, refined a little in Week 12 for presentation]
-- Scenarios: Sophia [Week 7, 12]
-- Defining ‘must have’ & ‘nice to have’ features: Sophia, Sam, Branden and Tina [Ongoing]
-- User research: Sophia, Sam, Branden [Week 6-10]
-- Design versions x3: Sophia (volleyball and teacher management x18 pages), Branden (space x7 pages), Tina (tug of war x2 pages) [Week 9]
-- User(A/B) testing: Sam and Sophia [Week 9-10]
-- Final design XD prototype: Sophia [Week 9]
-- Proof of concept prototype: Sam and Branden
-- Poster: Sam, Branden and Sophia [Week 11-12]
-- Promotional Material - Website: Sophia [Week 11-12]
-- Wiki Documentation: Sophia, Branden and Sam [Weeks 7-12]
+
+
+
 
 References:
 [1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
