@@ -1,12 +1,4 @@
-### Project Links
-
-[Prototype, Deployment Guide](https://github.com/deco3500gecko/DECO3500Gecko)
-
-[Conference Poster]( https://drive.google.com/file/d/1-AhA1fFjNSMepxISTyTRNykaMHG0IP_f/view?usp=sharing)
-
-[Promotional Material - Landing Site](http://glennb19.sg-host.com/wp-admin/home)
-
-### Interaction Design Lifecycle
+## Interaction Design Lifecycle
 Team Gecko follows the Interaction Design Lifecyle[1] method as a guide throughout the project to complete the design of Class Buddy, with heavy emphasis testing:
 
 <img src="https://user-images.githubusercontent.com/70739980/97540573-cad0c800-19fe-11eb-8fdc-6ef9ff3d21c5.png" width="500" height="200">
