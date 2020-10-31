@@ -66,7 +66,7 @@ User personas were also created to help in defining a top-level narrative for ou
 Scenario's for these users were also created and can be viewed using this [Link](https://docs.google.com/document/d/1AekGh5AeQj0TWDkbc_ykZ8cb_NZPrrDXfVyGCMvOErg/edit?usp=sharing.) 
 
 ### **_Action Identified: Based on analysis, arrive at features_**
-* *Roll Call Feature - Gamification elements are included such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be depicted by some form of illustration with visual appeal to as are in line with principles[3] of game design.
+* *Roll Call Feature - Gamification elements such that teams of 4 students each are formed with points being awarded for member attendance. Teams will be denoted/illustrated with visual appeal in line with principles[3] of game design.
 * *Rewards System - The rewards system was outlined such that students would be able to, with the points earned, collectively cash them in for chosen rewards. Further confirmed by survey feedback.
 This pertains to the _Freedom of choice_ gamification principle[3], to an extent letting students have pick of their desired rewards. However, teachers may also add rewards if deemed fitting of their strategy. 
 * Class Manager - Ability to track their class attendance pursuant to the idea of improving class attendance through integrating their personal educational strategies.
@@ -74,21 +74,22 @@ This pertains to the _Freedom of choice_ gamification principle[3], to an extent
 
 <img src="https://user-images.githubusercontent.com/70739980/97258588-ac7a9900-1853-11eb-8de5-1a082444927c.png" width="500" height="300">
 
-## Week 8 - [Designing first medium fidelity prototype] 1st Official Standup meeting (2nd Standup meeting)
+## Week 8 - [Designing medium fidelity prototype] Standup meeting
 ### **_Task Identified: Consolidate all inquiry results and design prototype_**
 Based on the first round of research and requirements elicited, one version of a medium fidelity prototype was first created: 
 [Proto_1](https://xd.adobe.com/view/ec46db1d-7b64-407e-b1a0-8417727c13cc-b915/)
 
-Due to time constraints recommended by our advisor due to time constraints against being too comprehensive with testing, citing A/B testing as an alternative. Thus, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
+Due to time constraints recommended by our advisor against being too comprehensive with testing, citing A/B testing as an alternative, we set out to develop 2 more prototypes comprising of the features as outlined in Week 7. 
 
-At this point in time, we also make the decision to pivot from our old choice of framework[Django] to CodeIgniter as it was discovered that rather than have pick a neutral framework in which no team member has any experience, in light of the time constraints, it is better choose a technology that at least one member has familiarity with. 
+In interest of time, we also decide to pivot from our old framework[Django] to CodeIgniter as it was discovered that rather than pick a neutral framework, it is better choose a technology that at least one member has familiarity with. 
 
 ## Week 9 - [Designing Alternatives]
 ### **_Task Identified: Designing alternatives - Plan for 3 medium fidelity prototypes for A/B testing_**
-The plan was made for 3 medium fidelity prototypes. The prototypes would minimally have the core features such as 
+
+The plan was made for 3 prototypes with the previously arrived features.
 
 ### **_Action Identified: Design of 3 medium fidelity prototypes_**
-3 Medium fidelity prototypes were designed. The "game" feature of the roll calls are as shown in the links below: 
+3 Medium fidelity prototypes were designed for evaluation in Week 10. The full designs accessible in the links below: 
 
 InterNet Ball: [ Proto_1 InterNet ball](https://xd.adobe.com/view/ec46db1d-7b64-407e-b1a0-8417727c13cc-b915/)
 
@@ -102,23 +103,21 @@ Tug O' War: [ Proto_3 Tug O' War ](https://xd.adobe.com/view/f314986a-96af-40f2-
 
 <img src="https://user-images.githubusercontent.com/70739980/97257987-5a854380-1852-11eb-8104-6c6119cd53b0.png" width="500" height="300">
 
-Three medium fidelity prototypes were created for subsequent user evaluation in Week 10. 
-
-## Week 10 - Evaluation(A/B Testing survey w/ open-ended questionnaire) 2nd Official Standup meeting, 3rd Standup
+## Week 10 - Evaluation(A/B Testing survey w/ open-ended questionnaire) 2nd Official Standup meeting
 
 ### **_Task Identified: Consolidate evaluation results_**
-The responses were garnered from students of personal contacts and additionally, from teachers. For teachers, the surveys were posted on two facebook groups: **(i) Queensland Primary School teachers Facebook group and also of the general** and **(ii) QLD teachers Facebook group in order to garner responses within a short frame of time**:
+Responses were garnered from students and from teachers. Surveys were posted on two facebook groups: **(i) Queensland Primary School teachers Facebook group and also of the general** and **(ii) QLD teachers Facebook group in order to garner responses within limited time**:
 
 <img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="300" height="500">
 
-Based on the second round of user research and the user responses from the survey, three medium fidelity prototypes were put to A/B testing with open-ended questionnaires asking each user their reasons for every preference they make. E.g For the roll call's game feature concept:
+Based on the second round of user research and the user responses from the survey, three prototypes were put to A/B testing with open-ended questionnaires asking each user their reasons for every preference they make. E.g For the roll call's game feature concept:
  
 <img src="https://user-images.githubusercontent.com/70739980/97258869-64a84180-1854-11eb-8114-ee87558c89f9.png" width="500" height="300">
 
+Open-ended questionnaires were incorporated in our A/B testing survey due to the acknowledged time constraints early on and foreseeing that we may not have the time to do a full evaluation in Week 12. This modification proved to be very useful in getting rapid feedback on guidelines to ancillary things like the user interface.
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here: 
 
 [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
-
 
 ### **_Action Identified: Design prototype based on evaluation results_**
 
@@ -128,7 +127,7 @@ One prototype was designed to be implemented as a high fidelity prototype in Wee
 
 ## Week 11
 ### Implementation of high-fidelity prototype
-This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12. This modification proved to be a useful tool to get rapid feedback on guidelines to ancillary things like the user interface. Now having the full picture, we were able to devote the week to implementation. 
+This week focuses on the implementation of the prototype. As stated in Week 10,  Now having the full picture, we were able to devote the week to implementation. 
 This included setting up the Dashboard, Class & Team Manager:
 
 <img src="https://user-images.githubusercontent.com/70739980/97767366-9b34d380-1b56-11eb-86d3-7c60e7b6fe55.png" width="500" height="400">
