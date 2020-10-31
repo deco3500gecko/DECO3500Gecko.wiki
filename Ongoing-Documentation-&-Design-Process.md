@@ -1,6 +1,6 @@
 ### Project Links
 
-[Prototype - ClassBuddy](https://github.com/deco3500gecko/DECO3500Gecko)
+[Prototype, Deployment Guide] - ClassBuddy](https://github.com/deco3500gecko/DECO3500Gecko)
 
 [Conference Poster](https://www.canva.com/design/DAELY5Cl6cs/J-VmdjDrSMDxNKoyDLTd6Q/view?utm_content=DAELY5Cl6cs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 
