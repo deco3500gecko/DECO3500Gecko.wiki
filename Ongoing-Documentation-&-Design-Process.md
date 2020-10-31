@@ -2,7 +2,7 @@
 
 [Prototype, Deployment Guide](https://github.com/deco3500gecko/DECO3500Gecko)
 
-[Conference Poster](https://www.canva.com/design/DAELY5Cl6cs/J-VmdjDrSMDxNKoyDLTd6Q/view?utm_content=DAELY5Cl6cs&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+[Conference Poster]( https://drive.google.com/file/d/1-AhA1fFjNSMepxISTyTRNykaMHG0IP_f/view?usp=sharing)
 
 [Promotional Material - Landing Site](http://glennb19.sg-host.com/wp-admin/home)
 
