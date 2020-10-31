@@ -149,10 +149,8 @@ Implementation was carried out for the rest of the features that included the co
 The backend functionality for our database was also fixed and implemented for the first demonstration. Barring time constraints, future directions would included one extra evaluation of this high-fidelity prototype testing it in a small classroom environment for improved attendance, as per our solution to the problem statement.
 
 ## List of Work Throughout Project
-Lastly, for reasons aforementioned, the list generated(fortnightly) to conclude who did what in the project: 
-
-
-
+Lastly, for reasons aforementioned, the list generated(fortnightly) to conclude who did what in the project:
+<img src="https://user-images.githubusercontent.com/70739980/97769991-4f8c2500-1b6a-11eb-9254-2a58a1f3ec60.png" width="500" height="500">
 
 
 References:
