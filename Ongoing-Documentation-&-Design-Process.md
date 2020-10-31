@@ -114,7 +114,7 @@ Based on the second round of user research and the user responses from the surve
  
 <img src="https://user-images.githubusercontent.com/70739980/97258869-64a84180-1854-11eb-8114-ee87558c89f9.png" width="500" height="300">
 
-Open-ended questionnaires were incorporated in our A/B testing survey due to the acknowledged time constraints early on and foreseeing that we may not have the time to do a full evaluation in Week 12. This modification proved to be very useful in getting rapid feedback on guidelines to ancillary things like the user interface.
+Open-ended questionnaires were incorporated in our A/B testing due to the acknowledged time constraints and foreseeing that we may not have the time to do a full evaluation in Week 12. This modification proved to be very useful in getting rapid feedback on guidelines to ancillary things like the user interface.
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here: 
 
 [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
@@ -146,7 +146,7 @@ Implementation was carried out for the rest of the features that included the co
 
 <img src="https://user-images.githubusercontent.com/70739980/97767715-eb149a00-1b58-11eb-99e8-b28569a9412d.png" width="500" height="400">
 
-The backend functionality for our database was also fixed and implemented for the first demonstration. Barring the time constraints, future directions would have included one extra evaluation of this high-fidelity prototype testing it in a small classroom environment to see if attendance does improve, in line with our solution to the problem statement that we started off with. 
+The backend functionality for our database was also fixed and implemented for the first demonstration. Barring time constraints, future directions would included one extra evaluation of this high-fidelity prototype testing it in a small classroom environment for improved attendance, as per our solution to the problem statement.
 
 ## List of Work Throughout Project
 Lastly, as mentioned at the start of this document, the list generated(fortnightly) to conclude who did what in the project, for ease of work attribution due to reasons aforementioned:
