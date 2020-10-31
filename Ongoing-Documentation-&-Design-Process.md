@@ -151,7 +151,7 @@ The backend functionality for our database was also fixed and implemented for th
 ## List of Work Throughout Project
 Lastly, as mentioned at the start of this document, the list generated(fortnightly) to conclude who did what in the project, for ease of work attribution due to reasons aforementioned:
 
-- Interviews with both teachers and students: Sophia and Sam [Week 6,8]
+- Interviews w/ teachers/students: Sophia and Sam [Week 6,7]
 - Secondary Research: Sophia, Sam and Branden [Weeks 6-10]
 - User Personas: Sophia and Branden [Week 7, refined a little in Week 12 for presentation]
 - Scenarios: Sophia [Week 7, 12]
