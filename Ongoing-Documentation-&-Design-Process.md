@@ -133,21 +133,21 @@ One prototype was designed to be implemented as a high fidelity prototype in Wee
 ## Week 11
 ### Implementation of high-fidelity prototype
 This week focuses on the implementation of the prototype. As stated in Week 10, we allowed open-ended questionnaires to be incorporated in our A/B testing survey due to the having acknowledged the time constraints early on and seeing that we may not have the time to do a full evaluation in week 12. This modification proved to be a useful tool to get rapid feedback on guidelines to ancillary things like the user interface. Now having the full picture, we were able to devote the week to implementation. 
-This included setting up the Dashboard, Class/Team Manager:
+This included setting up the Dashboard, Class & Team Manager:
 
 <img src="https://user-images.githubusercontent.com/70739980/97767366-9b34d380-1b56-11eb-86d3-7c60e7b6fe55.png" width="300" height="300">
 
-<img src="https://user-images.githubusercontent.com/70739980/97767472-329a2680-1b57-11eb-8867-b3530722ac9c.png" width="300" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97767576-ef8c8300-1b57-11eb-86ab-f74d223a46eb.png" width="300" height="300">
 
-<img src="https://user-images.githubusercontent.com/70739980/97767484-480f5080-1b57-11eb-9585-e9c1d69790cf.png" width="300" height="300">
-
-<img src="https://user-images.githubusercontent.com/70739980/97767489-4e9dc800-1b57-11eb-9f74-379ba5eed360.png" width="300" height="300">
-
-
+<img src="https://user-images.githubusercontent.com/70739980/97767635-4c883900-1b58-11eb-9b0c-6adc804d5078.png" width="300" height="300">
  
 ## Week 12
 ### Implementation of high-fidelity prototype 
-Implementation was carried out for the rest of the features that included the completion of backend functionality and a dynamic site feature on the dashboard to reflect the roll-call's spaceship race concept as well as the rewards system:
+Implementation was carried out for the rest of the features that included the completion of backend functionality and a dynamic site features on the dashboard to reflect the roll-call's spaceship race concept, the attendance graph as well as the rewards system:
+
+<img src="https://user-images.githubusercontent.com/70739980/97767635-4c883900-1b58-11eb-9b0c-6adc804d5078.png" width="300" height="300">
+
+
 
 
 
