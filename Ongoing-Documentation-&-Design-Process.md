@@ -40,8 +40,6 @@ We first committed and pushed a Django boilerplate to the Git at the end of week
 
 <img src="https://user-images.githubusercontent.com/70739980/97250974-02dedc00-1842-11eb-8516-c8fa40c0493f.png" width="500" height="300"> 
 
-**Commit logs of this push were LOST unfortunately. Due to a merge conflict that happened and with some problems discovered in a subsequent push of code, a fix was applied but would wipe the logs and subsequently cause all commit messages to be overwritten every push**
-
 ## Week 7[Establishing Requirements - Contextual Inquiry, Analysis of Contextual Inquiry]
 ### Continuation of User Research from Week 6
 ### **_Task Identified: Choose an analytical framework to analyse interview data_**
