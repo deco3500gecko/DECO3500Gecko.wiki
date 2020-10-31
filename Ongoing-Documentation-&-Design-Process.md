@@ -138,21 +138,21 @@ One prototype was designed to be implemented as a high fidelity prototype in Wee
 This week focuses on the implementation of the prototype. As stated in Week 10,  Now having the full picture, we were able to devote the week to implementation. 
 This included setting up the Dashboard, Class & Team Manager:
 
-<img src="https://user-images.githubusercontent.com/70739980/97767366-9b34d380-1b56-11eb-86d3-7c60e7b6fe55.png" width="570" height="400">
+<img src="https://user-images.githubusercontent.com/70739980/97767366-9b34d380-1b56-11eb-86d3-7c60e7b6fe55.png" width="670" height="400">
 
-<img src="https://user-images.githubusercontent.com/70739980/97767576-ef8c8300-1b57-11eb-86ab-f74d223a46eb.png" width="570" height="400">
+<img src="https://user-images.githubusercontent.com/70739980/97767576-ef8c8300-1b57-11eb-86ab-f74d223a46eb.png" width="670" height="400">
 
-<img src="https://user-images.githubusercontent.com/70739980/97767635-4c883900-1b58-11eb-9b0c-6adc804d5078.png" width="570" height="400">
+<img src="https://user-images.githubusercontent.com/70739980/97767635-4c883900-1b58-11eb-9b0c-6adc804d5078.png" width="670" height="400">
  
 ## Week 12
 ### Implementation of high-fidelity prototype 
 Implementation was carried out for the rest of the features that included the completion of backend functionality and a dynamic site features on the dashboard to reflect the roll-call's spaceship race concept, the attendance graph as well as the rewards system:
 
-<img src="https://user-images.githubusercontent.com/70739980/97767702-cf10f880-1b58-11eb-919c-55c3e8d3d43b.png" width="570" height="400">
+<img src="https://user-images.githubusercontent.com/70739980/97767702-cf10f880-1b58-11eb-919c-55c3e8d3d43b.png" width="670" height="400">
 
-<img src="https://user-images.githubusercontent.com/70739980/97767710-e3ed8c00-1b58-11eb-8665-c7643b10a46f.png" width="570" height="400">
+<img src="https://user-images.githubusercontent.com/70739980/97767710-e3ed8c00-1b58-11eb-8665-c7643b10a46f.png" width="670" height="400">
 
-<img src="https://user-images.githubusercontent.com/70739980/97767715-eb149a00-1b58-11eb-99e8-b28569a9412d.png" width="570" height="400">
+<img src="https://user-images.githubusercontent.com/70739980/97767715-eb149a00-1b58-11eb-99e8-b28569a9412d.png" width="670" height="400">
 
 The backend functionality for our database was also fixed and implemented for the first demonstration. Barring time constraints, future directions would included one extra evaluation of this high-fidelity prototype testing it in a small classroom environment for improved attendance, as per our solution to the problem statement.
 
