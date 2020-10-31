@@ -1,5 +1,5 @@
 ### Interaction Design Lifecycle
-Team Gecko follows the Interaction Design Lifecyle[1] method as a guide throughout the project to complete the design of Class Buddy:
+Team Gecko follows the Interaction Design Lifecyle[1] method as a guide throughout the project to complete the design of Class Buddy, with heavy emphasis testing:
 
 <img src="https://user-images.githubusercontent.com/70739980/97540573-cad0c800-19fe-11eb-8fdc-6ef9ff3d21c5.png" width="500" height="200">
 
@@ -108,8 +108,9 @@ Tug O' War: [ Proto_3 Tug O' War ](https://xd.adobe.com/view/f314986a-96af-40f2-
 
 Three medium fidelity prototypes were created for subsequent user evaluation in Week 10. 
 
-## Week 10 - Evaluation(A/B Testing survey w/ open-ended questionnaire) 2nd Official Standup meeting
+## Week 10 - Evaluation(A/B Testing survey w/ open-ended questionnaire) 2nd Official Standup meeting, 3rd Standup
 
+### **_Task Identified: Consolidate evaluation results_**
 The responses were garnered from students of personal contacts and additionally, from teachers. For teachers, the surveys were posted on two facebook groups: **(i) Queensland Primary School teachers Facebook group and also of the general** and **(ii) QLD teachers Facebook group in order to garner responses within a short frame of time**:
 
 <img src="https://user-images.githubusercontent.com/70739980/97648387-922cff00-1a8f-11eb-8ea6-8b07021bd44e.png " width="300" height="500">
@@ -121,6 +122,13 @@ Based on the second round of user research and the user responses from the surve
 The changes made to the high fidelity prototype are as indicated by the majority of respondent preference. Full results may be viewed here: 
 
 [Survey Results A/B Testing](https://docs.google.com/forms/d/1Znh02yztTfxCAy_EPxezmYLzThPVwGmzZBT_VNnZCFc/edit#responses)
+
+
+### **_Action Identified: Design prototype based on evaluation results_**
+
+Based on the above results in the cited evaluation of the 3 prototypes, summarised in a User Experience(UX) form: [ UX Feedback]( https://1drv.ms/x/s!Aog3k5tZJN2iiDUn4hEszcDycT4b?e=zT2Twa)  
+One prototype was designed to be implemented as a high fidelity prototype in Week 11-12:
+[Post_Eval_Prototype](https://xd.adobe.com/view/0b84874f-5a83-4657-9145-a01df781cac0-5ed7/?fullscreen)
 
 ## Week 11
 ### Implementation of high-fidelity prototype
