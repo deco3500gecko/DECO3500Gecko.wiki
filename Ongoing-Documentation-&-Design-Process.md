@@ -151,6 +151,6 @@ Lastly, as mentioned at the start, the list generated to conclude who did what i
 - Wiki Documentation: Sophia, Branden and Sam [Weeks 7-12]
 
 References:
-[1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
+[1] - Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version - Scientific Figure on ResearchGate. https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
 [2] - (2012) HCI Theory: Classical, Modern, and Contemporary, Yvonne Rogers
-[3]- Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61. Available from: https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
+[3]- Marache-Francisco, Cathie & Brangier, Eric. (2013). Perception of Gamification: Between Graphical Design and Persuasive Design. 10.1007/978-3-642-39241-2_61. https://www.researchgate.net/publication/235408734_Perception_of_Gamification_Between_Graphical_Design_and_Persuasive_Design)
