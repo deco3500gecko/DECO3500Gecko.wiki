@@ -161,7 +161,8 @@ Lastly, for reasons aforementioned, the list generated(fortnightly) to conclude 
 <img src="https://user-images.githubusercontent.com/70739980/97769991-4f8c2500-1b6a-11eb-9254-2a58a1f3ec60.png" width="600" height="500">
 
 References:
-[1] – I(2018) Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version – Andre, Andre. : https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
+
+[1] – (2018) Interaction Design to Enhance UX of University Timetable Plotting System on Mobile Version – Andre, Andre. : https://www.researchgate.net/figure/Interaction-Design-Lifecycle-Model_fig1_327907730 
 
 [2] - (2012) HCI Theory: Classical, Modern, and Contemporary, Yvonne Rogers
 
