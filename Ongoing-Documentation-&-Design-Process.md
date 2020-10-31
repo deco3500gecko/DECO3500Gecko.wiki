@@ -145,9 +145,9 @@ This included setting up the Dashboard, Class & Team Manager:
 ### Implementation of high-fidelity prototype 
 Implementation was carried out for the rest of the features that included the completion of backend functionality and a dynamic site features on the dashboard to reflect the roll-call's spaceship race concept, the attendance graph as well as the rewards system:
 
-<img src="https://user-images.githubusercontent.com/70739980/97767702-cf10f880-1b58-11eb-919c-55c3e8d3d43b" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97767702-cf10f880-1b58-11eb-919c-55c3e8d3d43b.png" width="500" height="300">
 
-<img src="https://user-images.githubusercontent.com/70739980/97767702-cf10f880-1b58-11eb-919c-55c3e8d3d43b" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/70739980/97767702-cf10f880-1b58-11eb-919c-55c3e8d3d43b.png" width="500" height="300">
 
 <img src="https://user-images.githubusercontent.com/70739980/97767710-e3ed8c00-1b58-11eb-8665-c7643b10a46f.png" width="500" height="300">
 
